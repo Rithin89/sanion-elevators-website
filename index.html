@@ -1,0 +1,2208 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SANION ELEVATORS | Precision Vertical Mobility</title>
+<meta name="description" content="SANION ELEVATORS — 30+ years of engineering excellence in passenger, hospital, MRL, panoramic, hydraulic, home and heavy-duty goods elevators. Manufacturing, installation, modernization and 24x7 maintenance." />
+<meta name="theme-color" content="#050811" />
+<meta property="og:title" content="SANION ELEVATORS | Precision Vertical Mobility" />
+<meta property="og:description" content="Speeds up to 8 m/s, high-rise installations up to 140 m and 4.5-ton heavy-duty capacity. ISO 9001 certified." />
+<meta property="og:type" content="website" />
+<!-- Content-Security-Policy: limits where scripts, styles and data may come from (XSS hardening). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com data:; img-src 'self' data: https:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src https://www.google.com; base-uri 'self'; form-action 'self' https://wa.me https://api.whatsapp.com" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+
+<!-- Fonts: Cinzel (architectural headings) + Plus Jakarta Sans (UI) + Inter (technical text) -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+
+<!-- Tailwind CSS (CDN) -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  if (window.tailwind) {
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#050811',
+            titanium: '#0B1120',
+            gold: { DEFAULT: '#D4AF37', light: '#F3E5AB', deep: '#A8862A' },
+            cobalt: '#38BDF8'
+          },
+          fontFamily: {
+            display: ['Cinzel', 'serif'],
+            ui: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace']
+          }
+        }
+      }
+    };
+  }
+</script>
+
+<!-- Icons: Lucide (UI icons) + Font Awesome (WhatsApp brand glyph only) -->
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/brands.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/fontawesome.min.css" />
+
+<style>
+/* =====================================================================
+   DESIGN TOKENS — Dark Architectural Luxury
+   ===================================================================== */
+:root{
+  --obsidian:#050811; --titanium:#0B1120; --slate:#1E293B; --line:rgba(148,163,184,.14);
+  --gold:#D4AF37; --gold-light:#F3E5AB; --gold-deep:#A8862A;
+  --gold-grad:linear-gradient(135deg,#A8862A 0%,#D4AF37 28%,#F3E5AB 50%,#D4AF37 72%,#A8862A 100%);
+  --cobalt:#38BDF8; --glass:rgba(15,23,42,.7); --text:#E2E8F0; --muted:#94A3B8;
+}
+*{box-sizing:border-box}
+html,body{background:var(--obsidian);color:var(--text)}
+body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:rgba(212,175,55,.35);color:#fff}
+.font-display{font-family:Cinzel,serif}
+.font-ui{font-family:"Plus Jakarta Sans",Inter,sans-serif}
+.font-mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+
+/* Metallic gold text & borders */
+.text-gold-metal{background:var(--gold-grad);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 8s linear infinite}
+@keyframes sheen{to{background-position:200% center}}
+.gold-border{position:relative}
+.gold-border::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(135deg,rgba(243,229,171,.55),rgba(212,175,55,.1) 40%,rgba(56,189,248,.12) 70%,rgba(212,175,55,.45));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+
+/* Dark glassmorphism surface */
+.glass{background:var(--glass);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border:1px solid var(--line);border-radius:1.25rem}
+.glass-hover{transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .45s,box-shadow .45s}
+.glass-hover:hover{transform:translateY(-6px);border-color:rgba(212,175,55,.45);box-shadow:0 24px 60px -20px rgba(212,175,55,.25),0 0 0 1px rgba(212,175,55,.08) inset}
+
+/* Buttons */
+.btn-gold{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;background:var(--gold-grad);background-size:200% auto;color:#0B0B0B;font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;letter-spacing:.04em;padding:.95rem 1.6rem;border-radius:.8rem;transition:background-position .6s,transform .25s,box-shadow .3s;box-shadow:0 10px 30px -10px rgba(212,175,55,.55)}
+.btn-gold:hover{background-position:right center;transform:translateY(-2px);box-shadow:0 18px 40px -12px rgba(212,175,55,.7)}
+.btn-ghost{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;border:1px solid rgba(212,175,55,.45);color:var(--gold-light);font-family:"Plus Jakarta Sans",sans-serif;font-weight:600;padding:.95rem 1.6rem;border-radius:.8rem;transition:all .3s;background:rgba(212,175,55,.04)}
+.btn-ghost:hover{background:rgba(212,175,55,.12);border-color:var(--gold)}
+.btn-cobalt{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(56,189,248,.45);color:#BAE6FD;padding:.75rem 1.2rem;border-radius:.7rem;font-weight:600;transition:all .3s;background:rgba(56,189,248,.06)}
+.btn-cobalt:hover{background:rgba(56,189,248,.15);box-shadow:0 0 24px rgba(56,189,248,.25)}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* Section scaffolding */
+.eyebrow{font-family:"Plus Jakarta Sans",sans-serif;font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);display:inline-flex;align-items:center;gap:.75rem}
+.eyebrow::before{content:"";width:2.25rem;height:1px;background:var(--gold-grad)}
+.section-title{font-family:Cinzel,serif;font-weight:700;letter-spacing:.02em;line-height:1.1}
+.divider-gold{height:1px;background:linear-gradient(90deg,transparent,rgba(212,175,55,.5),transparent)}
+.grid-bg{background-image:linear-gradient(rgba(148,163,184,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.05) 1px,transparent 1px);background-size:56px 56px}
+
+/* Reveal on scroll */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.no-io .reveal{opacity:1;transform:none}
+
+/* Navigation */
+#nav{transition:background .4s,border-color .4s,padding .4s}
+#nav.scrolled{background:rgba(5,8,17,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(212,175,55,.18)}
+.nav-link{position:relative;font-family:"Plus Jakarta Sans",sans-serif;font-size:.82rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#CBD5E1;transition:color .3s}
+.nav-link::after{content:"";position:absolute;left:0;bottom:-6px;height:1px;width:0;background:var(--gold-grad);transition:width .35s}
+.nav-link:hover{color:var(--gold-light)}
+.nav-link:hover::after{width:100%}
+
+/* =====================================================================
+   HERO — golden-hour metropolis (procedural SVG) + brand lettering
+   ===================================================================== */
+.hero-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;background:#050811}
+/* Golden-hour metropolis: procedural SVG scene (JS) over a pure-CSS sunset fallback */
+.hero-scene{position:absolute;left:0;right:0;top:0;height:max(100vh,760px);
+  background:radial-gradient(circle at 50% 56%,#FEF3C7 0 6%,rgba(245,158,11,.9) 11%,rgba(180,83,9,.45) 24%,transparent 46%),
+  linear-gradient(180deg,#070B16 0%,#0B1120 18%,#1E1B4B 38%,#4A1D4F 48%,#B45309 58%,#F59E0B 64%,#2a1636 74%,#050811 100%)}
+.hero-scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-grade{position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(5,8,17,.62) 0%,rgba(5,8,17,.05) 15%,rgba(5,8,17,0) 46%,rgba(5,8,17,.42) 66%,rgba(5,8,17,.86) 86%,#050811 100%),
+  linear-gradient(90deg,rgba(5,8,17,.38),transparent 38%,transparent 72%,rgba(5,8,17,.25))}
+@media(max-width:640px){.hero-scene{height:640px}}
+/* SVG scene animation hooks */
+.sc-rays{transform-box:view-box;transform-origin:800px 540px;animation:scSpin 260s linear infinite}
+@keyframes scSpin{to{transform:rotate(360deg)}}
+.sc-glow{transform-box:view-box;transform-origin:800px 540px;animation:scBreathe 9s ease-in-out infinite}
+@keyframes scBreathe{50%{opacity:.78;transform:scale(1.05)}}
+.sc-cloud{animation:scDrift var(--d,100s) ease-in-out infinite alternate}
+@keyframes scDrift{from{transform:translateX(-70px)}to{transform:translateX(90px)}}
+.sc-tw{animation:scTwinkle var(--t,3s) ease-in-out var(--dl,0s) infinite}
+@keyframes scTwinkle{0%,100%{opacity:.95}50%{opacity:.08}}
+.sc-beacon{animation:scBeacon 2.4s steps(1) var(--dl,0s) infinite}
+@keyframes scBeacon{0%,55%{opacity:1}56%,100%{opacity:.12}}
+.hero-copy{text-shadow:0 1px 14px rgba(5,8,17,.95)}
+
+/* Giant landmark brand lettering — gold/titanium 3D, legible against the sunset */
+.brand-depth{display:block;filter:drop-shadow(0 2px 0 #8a6a1c) drop-shadow(0 2px 0 #5a4310) drop-shadow(0 2px 0 #2e2208) drop-shadow(0 2px 0 #0b1120) drop-shadow(0 22px 28px rgba(5,8,17,.85))}
+.brand-word{display:inline-block;font-family:Cinzel,serif;font-weight:800;font-size:clamp(4.5rem,12vw,10.5rem);line-height:1;letter-spacing:.22em;margin-right:-.22em;white-space:nowrap;
+  background:linear-gradient(100deg,transparent 38%,rgba(255,255,255,.75) 50%,transparent 62%),repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 1px,transparent 1px 3px),linear-gradient(180deg,#FFFDF5 0%,#F3E5AB 26%,#D4AF37 56%,#A8862A 74%,#CBD5E1 100%);
+  background-size:260% 100%,auto,auto;background-position:160% 0,0 0,0 0;background-repeat:no-repeat,repeat,no-repeat;
+  -webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;-webkit-text-stroke:1px rgba(36,24,6,.5);
+  animation:sweepIn 1.7s cubic-bezier(.16,1,.3,1) .25s both,brandShine 7s ease-in-out 2.4s infinite}
+@keyframes sweepIn{from{opacity:0;transform:translateX(-14vw);clip-path:inset(0 100% 0 0);filter:blur(10px)}60%{filter:blur(0)}to{opacity:1;transform:none;clip-path:inset(0 0 0 0);filter:blur(0)}}
+@keyframes brandShine{0%,55%{background-position:160% 0,0 0,0 0}100%{background-position:-60% 0,0 0,0 0}}
+.brand-sub{display:block;margin-top:.9rem;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:clamp(.95rem,2.1vw,1.7rem);letter-spacing:.9em;margin-right:-.9em;color:#FFF7E0;text-shadow:0 2px 0 #7c5c14,0 3px 14px rgba(5,8,17,.95),0 0 30px rgba(5,8,17,.6)}
+.brand-tagline{margin-top:1.6rem;display:inline-flex;align-items:center;gap:1rem;font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;font-size:clamp(.66rem,1.15vw,.92rem);letter-spacing:.3em;color:#F8FAFC;text-shadow:0 2px 12px rgba(5,8,17,1),0 0 4px rgba(5,8,17,.9)}
+.brand-tagline::before,.brand-tagline::after{content:"";width:clamp(1.5rem,5vw,4rem);height:1px;background:linear-gradient(90deg,transparent,#FDE68A)}
+.brand-tagline::after{transform:scaleX(-1)}
+.brand-fade{animation:fadeUp 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media(max-width:640px){.brand-word{font-size:16vw;letter-spacing:.14em;margin-right:-.14em}.brand-sub{letter-spacing:.6em;margin-right:-.6em}.brand-tagline{display:block;letter-spacing:.16em;line-height:1.9}.brand-tagline::before,.brand-tagline::after{display:none}}
+
+/* Brand wordmark & emblem — authentic SANION royal corporate blue */
+.wordmark{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;letter-spacing:.06em;background:linear-gradient(180deg,#BAE6FD 0%,#38BDF8 38%,#1D4ED8 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 10px rgba(56,189,248,.28))}
+.wordmark-sub{font-family:"Plus Jakarta Sans",sans-serif;font-weight:600;letter-spacing:.62em;color:#CBD5E1;opacity:.9}
+.sanion-emblem{filter:drop-shadow(0 0 8px rgba(56,189,248,.45));display:inline-block;vertical-align:middle}
+
+/* =====================================================================
+   LIVE ELEVATOR — mechanical shaft: machine, sheaves, ropes, rails,
+   glass & brushed-gold panoramic car, counterweight, pit buffers
+   ===================================================================== */
+.shaft-wrap{display:grid;grid-template-columns:40px 1fr;gap:12px}
+.shaft{position:relative;height:470px;border-radius:12px;overflow:hidden;border:1px solid rgba(212,175,55,.35);
+  background:linear-gradient(90deg,rgba(0,0,0,.55),transparent 8%,transparent 92%,rgba(0,0,0,.55)),
+  repeating-linear-gradient(0deg,rgba(148,163,184,.045) 0 1px,transparent 1px 46px),
+  linear-gradient(180deg,#0d1424,#070b14 60%,#05070d);
+  box-shadow:inset 0 0 50px rgba(0,0,0,.8),0 0 0 1px rgba(56,189,248,.12),0 0 40px -10px rgba(56,189,248,.25)}
+.shaft-glass{position:absolute;inset:0;z-index:20;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.07) 0 10%,transparent 10% 30%,rgba(255,255,255,.035) 30% 34%,transparent 34%)}
+.machine{position:absolute;left:0;right:0;top:0;height:42px;z-index:8;background:linear-gradient(180deg,#1f2937,#0b1120);border-bottom:2px solid #334155;box-shadow:0 4px 10px rgba(0,0,0,.6)}
+.machine .tag{position:absolute;left:8px;top:4px;font:600 7px/1 "JetBrains Mono",monospace;letter-spacing:.18em;color:#64748B}
+.motor{position:absolute;top:13px;width:24px;height:20px;border-radius:4px;z-index:9;background:linear-gradient(180deg,#38BDF8,#1D4ED8 55%,#1e3a8a);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 2px 6px rgba(0,0,0,.6)}
+.sheave{position:absolute;top:9px;width:28px;height:28px;margin-left:-14px;border-radius:50%;z-index:10;
+  background:radial-gradient(circle,#e5e7eb 0 2.5px,#475569 3px 4.5px,transparent 5px),
+  conic-gradient(#94a3b8 0 5deg,transparent 5deg 60deg,#94a3b8 60deg 65deg,transparent 65deg 120deg,#94a3b8 120deg 125deg,transparent 125deg 180deg,#94a3b8 180deg 185deg,transparent 185deg 240deg,#94a3b8 240deg 245deg,transparent 245deg 300deg,#94a3b8 300deg 305deg,transparent 305deg),
+  radial-gradient(circle,#0f172a 0 9px,#cbd5e1 9.5px,#64748b 12px,#1e293b 13.5px);
+  box-shadow:0 0 0 1px rgba(212,175,55,.55),0 4px 10px rgba(0,0,0,.6);will-change:transform}
+.rail{position:absolute;top:42px;bottom:0;width:5px;z-index:2;background:linear-gradient(90deg,#475569,#e2e8f0 45%,#64748b);box-shadow:0 0 4px rgba(0,0,0,.7)}
+.rail::after{content:"";position:absolute;left:-4px;right:-4px;top:0;bottom:0;background:repeating-linear-gradient(180deg,transparent 0 42px,#334155 42px 46px)}
+.rail.cw-r{width:3px}
+.ropes{position:absolute;top:23px;width:8px;margin-left:-4px;z-index:3;height:0;
+  background:repeating-linear-gradient(160deg,#e2e8f0 0 1.5px,#64748b 1.5px 3px);box-shadow:0 0 3px rgba(0,0,0,.6);
+  -webkit-mask:repeating-linear-gradient(90deg,#000 0 2px,transparent 2px 3px);mask:repeating-linear-gradient(90deg,#000 0 2px,transparent 2px 3px)}
+.shaft.moving .ropes{animation:ropeVib .11s linear infinite}
+@keyframes ropeVib{50%{transform:translateX(.6px)}}
+.landing{position:absolute;left:0;right:0;height:0;z-index:1;border-top:1px dashed rgba(148,163,184,.16)}
+.landing::before{content:"";position:absolute;left:8px;width:calc(64% + 10px);top:-3px;height:3px;background:linear-gradient(90deg,#334155,#94a3b8,#334155)}
+.landing.active::before{background:linear-gradient(90deg,#1D4ED8,#38BDF8,#1D4ED8);box-shadow:0 0 8px #38BDF8}
+.pit{position:absolute;left:0;right:0;bottom:0;height:10px;z-index:2;background:repeating-linear-gradient(135deg,#1f2937 0 6px,#111827 6px 12px);border-top:1px solid #334155}
+.buffer{position:absolute;bottom:10px;width:10px;height:12px;margin-left:-5px;z-index:2;border-radius:3px 3px 0 0;background:linear-gradient(90deg,#b45309,#fbbf24,#b45309)}
+/* Counterweight */
+.cw{position:absolute;top:0;right:7%;width:14%;height:66px;z-index:4;will-change:transform;border-radius:3px;
+  background:repeating-linear-gradient(180deg,#475569 0 7px,#1e293b 7px 8px);border:2px solid #94a3b8;box-shadow:0 6px 14px rgba(0,0,0,.7),inset 0 0 6px rgba(0,0,0,.6)}
+.cw::before{content:"";position:absolute;left:50%;top:-6px;width:8px;margin-left:-4px;height:5px;background:#94a3b8;border-radius:2px}
+.cw::after{content:"";position:absolute;left:0;right:0;bottom:0;height:9px;background:repeating-linear-gradient(135deg,#D4AF37 0 5px,#0b1120 5px 10px)}
+/* Car */
+.car{position:absolute;top:0;left:13px;width:64%;height:132px;z-index:5;will-change:transform}
+.car::before{content:"";position:absolute;top:0;bottom:6px;left:-6px;right:-6px;border-left:3px solid #475569;border-right:3px solid #475569;pointer-events:none}
+.car::after{content:"";position:absolute;left:8%;right:8%;top:100%;height:34px;background:radial-gradient(ellipse at top,rgba(251,191,36,.2),transparent 70%);pointer-events:none}
+.crosshead{position:absolute;left:-6px;right:-6px;top:0;height:7px;border-radius:2px;background:linear-gradient(180deg,#94a3b8,#334155 60%,#1e293b);box-shadow:0 2px 4px rgba(0,0,0,.6)}
+.crosshead::before{content:"";position:absolute;left:50%;top:-5px;width:12px;margin-left:-6px;height:6px;background:linear-gradient(180deg,#cbd5e1,#64748b);border-radius:2px}
+.sgear{position:absolute;top:1px;width:7px;height:13px;background:#1e293b;border:1px solid #94a3b8;border-radius:1px}
+.sgear.l{left:-10px}.sgear.r{right:-10px}
+.cab{position:absolute;left:0;right:0;top:7px;bottom:8px;border-radius:3px;padding:2px;
+  background:linear-gradient(135deg,#7c6119,#F3E5AB 28%,#D4AF37 52%,#fff3c4 64%,#8a6d1f);
+  box-shadow:0 0 26px rgba(251,191,36,.28),0 10px 24px rgba(0,0,0,.75)}
+.transom{position:relative;height:15px;display:flex;align-items:center;justify-content:center;gap:4px;border-radius:2px 2px 0 0;
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.1) 0 1px,transparent 1px 3px),linear-gradient(180deg,#f3e3a2,#c9a43a 60%,#9c7a22);border-bottom:1px solid #6b5418}
+.transom b{font:800 6.5px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:.26em;color:#3f2f08;text-shadow:0 1px 0 rgba(255,248,220,.7),0 -1px 0 rgba(60,40,0,.35);white-space:nowrap}
+.cab-in{position:absolute;left:2px;right:2px;top:17px;bottom:2px;overflow:hidden;border-radius:0 0 2px 2px;background:#140f0a}
+.cab-in .view{position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(255,237,180,.28),rgba(120,60,10,.18) 60%,rgba(0,0,0,.35)),
+  linear-gradient(90deg,transparent 32.6%,rgba(212,175,55,.85) 32.6% 33.6%,transparent 33.6% 66.2%,rgba(212,175,55,.85) 66.2% 67.2%,transparent 67.2%),
+  repeating-linear-gradient(90deg,rgba(12,9,28,.95) 0 8%,rgba(30,20,50,.9) 8% 10%,transparent 10% 13%,rgba(12,9,28,.9) 13% 21%,transparent 21% 25%) 0 100%/100% 52% no-repeat,
+  radial-gradient(circle at 60% 62%,#FEF3C7 0 6%,rgba(245,158,11,.9) 12%,transparent 34%),
+  linear-gradient(180deg,#1E1B4B 0%,#7c2d12 40%,#F59E0B 68%,#B45309 100%)}
+.cab-in .glass-ref{position:absolute;inset:0;mix-blend-mode:screen;background:linear-gradient(120deg,transparent 18%,rgba(255,255,255,.24) 26%,transparent 34%,transparent 60%,rgba(255,255,255,.1) 66%,transparent 72%)}
+.cab-in .spots{position:absolute;top:2px;left:12%;right:12%;display:flex;justify-content:space-between;z-index:2}
+.cab-in .spots i{width:6px;height:3px;border-radius:50%;background:#fff;box-shadow:0 0 6px 2px #fde68a}
+.cab-in .cones{position:absolute;inset:0;mix-blend-mode:screen;background:
+  radial-gradient(ellipse 16% 80% at 14% 0,rgba(255,236,170,.42),transparent 70%),
+  radial-gradient(ellipse 16% 80% at 50% 0,rgba(255,236,170,.42),transparent 70%),
+  radial-gradient(ellipse 16% 80% at 86% 0,rgba(255,236,170,.42),transparent 70%)}
+.cab-in .handrail{position:absolute;left:5%;right:5%;top:54%;height:3px;border-radius:2px;background:linear-gradient(180deg,#fff7d6,#D4AF37,#7c6119);box-shadow:0 2px 3px rgba(0,0,0,.6)}
+.cab-in .person{position:absolute;bottom:7px;width:9%;border-radius:40% 40% 8% 8%;background:linear-gradient(180deg,#0b0f1a,#22193a)}
+.cab-in .person::before{content:"";position:absolute;left:12%;width:76%;top:-11px;height:9px;border-radius:50%;background:#0b0f1a}
+.cab-in .floor-m{position:absolute;left:0;right:0;bottom:0;height:7px;background:linear-gradient(115deg,transparent 40%,rgba(120,113,108,.5) 41%,transparent 43%),linear-gradient(180deg,#f5f5f4,#d6d3d1)}
+.car .door{position:absolute;top:0;bottom:0;width:50%;z-index:3;transition:transform 1.05s cubic-bezier(.6,0,.25,1);
+  background:linear-gradient(90deg,rgba(0,0,0,.35),transparent 12%,transparent 88%,rgba(0,0,0,.35)),repeating-linear-gradient(90deg,rgba(255,255,255,.13) 0 1px,transparent 1px 2px),linear-gradient(100deg,#6b7280,#e5e7eb 35%,#9ca3af 55%,#f3f4f6 70%,#6b7280)}
+.car .door.l{left:0}.car .door.r{right:0}
+.car.open .door.l{transform:translateX(-97%)}
+.car.open .door.r{transform:translateX(97%)}
+.car .seam{position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;z-index:4;transition:opacity .35s;
+  background:linear-gradient(180deg,transparent,#fde68a 18%,#38BDF8 50%,#fde68a 82%,transparent);box-shadow:0 0 8px #fde68a,0 0 16px rgba(56,189,248,.85)}
+.car.open .seam{opacity:0}
+.car .glare{position:absolute;inset:0;z-index:5;pointer-events:none;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.28) 45%,transparent 55%);transform:translateX(-130%)}
+.shaft.moving .car .glare{animation:glare 1.5s linear infinite}
+@keyframes glare{to{transform:translateX(130%)}}
+.apron{position:absolute;left:5%;right:5%;bottom:0;height:8px;background:linear-gradient(180deg,#475569,#0f172a);clip-path:polygon(0 0,100% 0,90% 100%,10% 100%)}
+.floor-scale{position:relative;height:470px}
+.floor-mark{position:absolute;left:0;right:0;transform:translateY(-50%);display:flex;align-items:center;gap:5px;font-family:"JetBrains Mono",monospace;font-size:.68rem;color:#64748B;transition:color .3s}
+.floor-mark::after{content:"";flex:1;height:1px;background:rgba(148,163,184,.25)}
+.floor-mark.active{color:var(--cobalt);text-shadow:0 0 10px rgba(56,189,248,.8)}
+.floor-mark.active::after{background:var(--cobalt)}
+.indicator{font-family:"JetBrains Mono",monospace;color:var(--cobalt);text-shadow:0 0 14px rgba(56,189,248,.9),0 0 2px #fff}
+.dot-matrix{background-image:radial-gradient(rgba(56,189,248,.15) 1px,transparent 1.5px);background-size:4px 4px}
+.call-btn{width:56px;height:56px;border-radius:999px;display:flex;align-items:center;justify-content:center;font-family:"JetBrains Mono",monospace;font-weight:700;color:var(--gold-light);position:relative;transition:all .3s;
+  border:1px solid rgba(212,175,55,.55);background:radial-gradient(circle at 50% 40%,#1b2537 0 52%,#0b1120 53% 60%,transparent 61%),conic-gradient(from 210deg,#7c6119,#F3E5AB,#D4AF37,#7c6119,#e2e8f0,#7c6119);
+  box-shadow:0 6px 16px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.2)}
+.call-btn:hover{transform:translateY(-2px) scale(1.04)}
+.call-btn.lit{color:#E0F2FE;text-shadow:0 0 10px #38BDF8;box-shadow:0 0 0 2px rgba(56,189,248,.6),0 0 24px rgba(56,189,248,.65),inset 0 0 12px rgba(56,189,248,.4)}
+.call-btn.lit::after{content:"";position:absolute;inset:-6px;border-radius:999px;border:1px solid rgba(56,189,248,.6);animation:ring 1.4s ease-out infinite}
+@keyframes ring{from{transform:scale(.9);opacity:1}to{transform:scale(1.35);opacity:0}}
+.dir-arrow{transition:opacity .3s,transform .3s}
+.dir-arrow.on{opacity:1;color:var(--cobalt);filter:drop-shadow(0 0 8px rgba(56,189,248,.9))}
+.dir-arrow.off{opacity:.18}
+@media(max-width:640px){.shaft,.floor-scale{height:430px}}
+
+/* Stat tiles */
+.stat-num{font-family:Cinzel,serif;font-weight:700}
+
+/* Marquee */
+.marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marquee-track{display:flex;gap:1.25rem;width:max-content;animation:marquee 45s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee.rev .marquee-track{animation-direction:reverse;animation-duration:38s}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.client-chip{display:flex;align-items:center;gap:.75rem;padding:1rem 1.5rem;border-radius:1rem;background:rgba(15,23,42,.6);border:1px solid var(--line);white-space:nowrap;font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;letter-spacing:.06em;color:#E2E8F0}
+.client-chip small{display:block;font-family:Inter;font-weight:500;font-size:.68rem;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.client-mono{width:42px;height:42px;border-radius:.7rem;display:flex;align-items:center;justify-content:center;font-family:Cinzel,serif;font-weight:800;font-size:.8rem;color:#0b0b0b;background:var(--gold-grad);flex-shrink:0}
+.client-mono.intl{background:linear-gradient(135deg,#0ea5e9,#38BDF8,#a5f3fc)}
+
+/* Filter chips */
+.chip{padding:.55rem 1.1rem;border-radius:999px;border:1px solid var(--line);font-family:"Plus Jakarta Sans",sans-serif;font-size:.8rem;font-weight:600;color:#CBD5E1;transition:all .3s;background:rgba(15,23,42,.5)}
+.chip:hover{border-color:rgba(212,175,55,.5);color:var(--gold-light)}
+.chip.active{background:var(--gold-grad);color:#0b0b0b;border-color:transparent}
+.solution-card.hide{display:none}
+.spec-pill{font-family:"JetBrains Mono",monospace;font-size:.7rem;padding:.3rem .6rem;border-radius:.45rem;background:rgba(56,189,248,.08);border:1px solid rgba(56,189,248,.25);color:#BAE6FD}
+
+/* Form controls */
+.field{width:100%;background:rgba(5,8,17,.7);border:1px solid rgba(148,163,184,.2);border-radius:.75rem;padding:.85rem 1rem;color:#F1F5F9;font-size:.95rem;transition:border-color .3s,box-shadow .3s;appearance:none;-webkit-appearance:none}
+.field:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.15)}
+select.field{background-image:linear-gradient(45deg,transparent 50%,#D4AF37 50%),linear-gradient(135deg,#D4AF37 50%,transparent 50%);background-position:calc(100% - 20px) 55%,calc(100% - 15px) 55%;background-size:5px 5px;background-repeat:no-repeat;padding-right:2.5rem}
+select.field option{background:#0B1120;color:#F1F5F9}
+.field.invalid{border-color:#f87171;box-shadow:0 0 0 3px rgba(248,113,113,.15)}
+.label{display:block;font-family:"Plus Jakarta Sans",sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#94A3B8;margin-bottom:.45rem}
+.err{color:#fca5a5;font-size:.75rem;margin-top:.3rem;min-height:1em}
+.hp-field{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+
+/* Calculator output */
+.dim-card{border-radius:1rem;padding:1.1rem 1.2rem;background:rgba(5,8,17,.6);border:1px solid var(--line)}
+.dim-val{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:1.35rem;color:#F8FAFC}
+.dim-val .u{font-size:.75rem;color:var(--muted);margin-left:.25rem}
+.dim-flash{animation:flash .6s ease}
+@keyframes flash{0%{color:var(--cobalt);text-shadow:0 0 12px rgba(56,189,248,.9)}100%{color:#F8FAFC}}
+
+/* =====================================================================
+   CABIN VISUALIZER — perspective cabin with 3D lighting & stone floors
+   ===================================================================== */
+.cabin-stage{perspective:1400px}
+.cabin{position:relative;aspect-ratio:4/5;width:100%;max-width:440px;margin:auto;border-radius:12px;overflow:hidden;background:#05070d;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.8,.2,1);
+  box-shadow:0 40px 90px -30px rgba(0,0,0,.95),0 0 0 1px rgba(212,175,55,.35),0 0 60px -20px rgba(245,158,11,.25)}
+.cabin .plane{position:absolute;inset:0;transition:background 1s ease,filter 1s}
+.cabin .back,.cabin .back-shade,.cabin .light-pools,.cabin .skyline-view,.cabin .mirror-sheen{clip-path:polygon(18% 14%,82% 14%,82% 84%,18% 84%)}
+.cabin .left,.cabin .left-shade{clip-path:polygon(0 0,18% 14%,18% 84%,0 100%)}
+.cabin .right,.cabin .right-shade{clip-path:polygon(100% 0,82% 14%,82% 84%,100% 100%)}
+.cabin .left{filter:brightness(.8)}
+.cabin .right{filter:brightness(.64)}
+.cabin .back-shade{background:linear-gradient(90deg,rgba(0,0,0,.5),transparent 13%,transparent 87%,rgba(0,0,0,.5)),linear-gradient(180deg,rgba(0,0,0,.35),transparent 16%,transparent 76%,rgba(0,0,0,.55))}
+.cabin .left-shade{background:linear-gradient(90deg,rgba(255,240,200,.14),rgba(0,0,0,.5))}
+.cabin .right-shade{background:linear-gradient(270deg,rgba(255,240,200,.08),rgba(0,0,0,.58))}
+.cabin .ceil{clip-path:polygon(0 0,100% 0,82% 14%,18% 14%);background:radial-gradient(ellipse at 50% 100%,rgba(253,230,138,.18),transparent 60%),repeating-linear-gradient(90deg,#141a26 0 24%,#0b0f18 24% 25%),linear-gradient(180deg,#0b0f18,#1a2233)}
+.cabin .cove{position:absolute;left:18%;right:18%;top:13.6%;height:.7%;background:linear-gradient(90deg,transparent,#fde68a 20%,#fff7d6 50%,#fde68a 80%,transparent);box-shadow:0 0 18px 5px rgba(253,230,138,.55)}
+.cabin .floor{clip-path:polygon(18% 84%,82% 84%,100% 100%,0 100%)}
+.cabin .floor-gloss{clip-path:polygon(18% 84%,82% 84%,100% 100%,0 100%);background:linear-gradient(180deg,rgba(255,255,255,.28),transparent 45%),linear-gradient(90deg,rgba(0,0,0,.35),transparent 25%,transparent 75%,rgba(0,0,0,.35));mix-blend-mode:screen;pointer-events:none}
+.cabin .floor-shadow{position:absolute;left:18%;right:18%;top:83%;height:3%;background:linear-gradient(180deg,rgba(0,0,0,.55),transparent)}
+.cabin .light-pools{mix-blend-mode:screen;pointer-events:none;background:
+  radial-gradient(ellipse 9% 34% at 28% 14%,rgba(255,240,200,.42),transparent 72%),
+  radial-gradient(ellipse 9% 34% at 42.7% 14%,rgba(255,240,200,.42),transparent 72%),
+  radial-gradient(ellipse 9% 34% at 57.3% 14%,rgba(255,240,200,.42),transparent 72%),
+  radial-gradient(ellipse 9% 34% at 72% 14%,rgba(255,240,200,.42),transparent 72%)}
+.cabin .lights{position:absolute;top:4%;left:22%;right:22%;height:5%;display:flex;gap:6%;justify-content:center;align-items:center}
+.cabin .lights span{width:8%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff 0 35%,#FFF8E1 50%,#a8862a 70%);box-shadow:0 0 18px 6px rgba(255,236,179,.6)}
+.cabin .rail-h{position:absolute;left:21%;right:21%;top:56%;height:1.5%;border-radius:6px;background:linear-gradient(180deg,#fffaf0,#e2e8f0 30%,#94a3b8 60%,#475569);box-shadow:0 6px 10px rgba(0,0,0,.55)}
+.cabin .rail-h::before,.cabin .rail-h::after{content:"";position:absolute;top:100%;width:1.4%;height:200%;background:#94a3b8}
+.cabin .rail-h::before{left:8%}.cabin .rail-h::after{right:8%}
+.cabin .mirror-sheen{background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.22) 42%,transparent 50%);background-size:220% 100%;background-position:var(--mx,50%) 0;pointer-events:none;mix-blend-mode:screen;transition:opacity .8s}
+.cabin .skyline-view{position:absolute;inset:0;opacity:0;transition:opacity 1s;background:
+  repeating-linear-gradient(90deg,rgba(12,9,28,.96) 0 7%,rgba(40,25,60,.9) 7% 9%,transparent 9% 12%,rgba(12,9,28,.92) 12% 19%,transparent 19% 23%) 0 100%/100% 50% no-repeat,
+  radial-gradient(circle at 55% 60%,#FEF3C7 0 5%,rgba(245,158,11,.85) 11%,transparent 32%),
+  linear-gradient(180deg,#1E1B4B 0%,#7c2d12 40%,#F59E0B 70%,#B45309)}
+.cabin.glass-mode .skyline-view{opacity:1}
+.cabin .cop-mini{position:absolute;right:7%;top:34%;width:6.5%;height:30%;border-radius:4px;padding:3px 0;display:flex;flex-direction:column;align-items:center;gap:6%;
+  background:linear-gradient(180deg,#1f2937,#030712);box-shadow:0 0 0 1px rgba(212,175,55,.55),0 0 12px rgba(56,189,248,.3);transform:skewY(-14deg)}
+.cabin .cop-mini i{width:46%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(56,189,248,.8);box-shadow:0 0 4px rgba(56,189,248,.7)}
+.cabin .portal{position:absolute;inset:0;border-radius:12px;pointer-events:none;box-shadow:inset 0 0 0 6px #0b0f18,inset 0 0 0 8px rgba(212,175,55,.65),inset 0 0 70px rgba(0,0,0,.55)}
+.finish-opt{display:flex;align-items:center;gap:.8rem;padding:.75rem .9rem;border-radius:.9rem;border:1px solid var(--line);background:rgba(15,23,42,.5);text-align:left;transition:all .3s;width:100%}
+.finish-opt:hover{border-color:rgba(212,175,55,.45)}
+.finish-opt.active{border-color:var(--gold);background:rgba(212,175,55,.08);box-shadow:0 0 0 1px rgba(212,175,55,.25) inset}
+.swatch{width:38px;height:38px;border-radius:.6rem;flex-shrink:0;box-shadow:0 0 0 1px rgba(255,255,255,.15) inset}
+.floor-opt{padding:.45rem .9rem;border-radius:.6rem;font-size:.75rem;font-weight:600;border:1px solid var(--line);color:#CBD5E1;display:inline-flex;align-items:center;gap:.5rem;transition:all .3s}
+.floor-opt span{width:16px;height:16px;border-radius:4px;box-shadow:0 0 0 1px rgba(255,255,255,.2) inset}
+.floor-opt.active{border-color:var(--gold);color:var(--gold-light);background:rgba(212,175,55,.08)}
+
+/* COP / LOP glass touch panels with SANION faceplate */
+.cop{position:relative;overflow:hidden;width:200px;max-width:100%;border-radius:16px;padding:16px 16px 18px;transition:background .6s,color .6s,box-shadow .6s}
+.cop::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(125deg,rgba(255,255,255,.16) 0 18%,transparent 18% 60%,rgba(255,255,255,.05) 60% 64%,transparent 64%)}
+.cop.black{background:linear-gradient(160deg,#111827,#030712 60%,#0f172a);color:#E2E8F0;box-shadow:0 0 0 1px rgba(212,175,55,.4),0 0 0 5px #1f2937,0 0 0 6px rgba(148,163,184,.35),0 24px 50px -20px #000,inset 0 1px 0 rgba(255,255,255,.14)}
+.cop.white{background:linear-gradient(160deg,#ffffff,#e5e7eb 60%,#f8fafc);color:#0f172a;box-shadow:0 0 0 1px rgba(212,175,55,.5),0 0 0 5px #cbd5e1,0 0 0 6px rgba(71,85,105,.4),0 24px 50px -20px #000,inset 0 1px 0 #fff}
+.cop-brand{display:flex;align-items:center;justify-content:center;gap:6px;margin-bottom:12px}
+.cop-brand .wordmark{font-size:.8rem;letter-spacing:.14em}
+.cop .display{position:relative;height:62px;border-radius:8px;display:flex;align-items:center;justify-content:center;gap:10px;background:#02040a;border:1px solid rgba(56,189,248,.25);margin-bottom:16px;overflow:hidden;box-shadow:inset 0 2px 8px rgba(0,0,0,.8)}
+.cop .display.dot .disp-text{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:2rem;color:#F3E5AB;letter-spacing:.12em;text-shadow:0 0 8px rgba(212,175,55,.95);-webkit-mask:radial-gradient(circle,#000 55%,transparent 60%) 0 0/3px 3px;mask:radial-gradient(circle,#000 55%,transparent 60%) 0 0/3px 3px}
+.cop .display.lcd{background:linear-gradient(180deg,#0c4a6e,#082f49)}
+.cop .display.lcd .disp-text{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:1.9rem;color:#E0F2FE;text-shadow:0 0 10px rgba(56,189,248,.8)}
+.cop-keys{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cop-key{aspect-ratio:1;border-radius:999px;display:flex;align-items:center;justify-content:center;font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;font-size:.85rem;border:1px solid currentColor;opacity:.75;transition:all .25s;background:radial-gradient(circle at 40% 30%,rgba(255,255,255,.12),transparent 60%);color:inherit}
+.cop-key:hover{opacity:1}
+.cop-key.on{opacity:1;color:#38BDF8;box-shadow:0 0 14px rgba(56,189,248,.7),inset 0 0 8px rgba(56,189,248,.4);border-color:#38BDF8}
+.lop{width:110px;border-radius:14px;padding:16px 12px;display:flex;flex-direction:column;align-items:center;gap:12px;transition:background .6s,color .6s}
+.lop .lop-btn{position:relative;width:46px;height:46px;border-radius:999px;border:1px solid currentColor;display:flex;align-items:center;justify-content:center;opacity:.75;background:transparent;color:inherit;transition:all .25s}
+.lop .lop-btn.on{opacity:1;color:#38BDF8;border-color:#38BDF8;box-shadow:0 0 14px rgba(56,189,248,.7)}
+
+/* Safety cards */
+.safety-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,rgba(56,189,248,.15),rgba(56,189,248,.02));border:1px solid rgba(56,189,248,.3);color:var(--cobalt)}
+
+/* Star performers carousel */
+.stars-viewport{overflow:hidden;border-radius:1.5rem}
+.stars-track{display:flex;transition:transform .9s cubic-bezier(.65,0,.35,1)}
+.star-slide{flex:0 0 100%;padding:4px}
+@media(min-width:768px){.star-slide{flex-basis:50%}}
+@media(min-width:1200px){.star-slide{flex-basis:33.3333%}}
+.avatar{width:96px;height:96px;border-radius:999px;object-fit:cover;padding:3px;background:var(--gold-grad)}
+.avatar-fallback{width:96px;height:96px;border-radius:999px;display:flex;align-items:center;justify-content:center;font-family:Cinzel,serif;font-weight:800;font-size:1.8rem;color:var(--gold-light);background:radial-gradient(circle at 30% 30%,#1e293b,#050811);box-shadow:0 0 0 3px #D4AF37}
+.badge-gold{display:inline-flex;align-items:center;gap:.4rem;padding:.35rem .75rem;border-radius:999px;font-size:.7rem;font-weight:700;letter-spacing:.06em;color:#0b0b0b;background:var(--gold-grad)}
+.car-dot{width:8px;height:8px;border-radius:999px;background:#334155;transition:all .3s}
+.car-dot.active{width:28px;background:var(--gold)}
+
+/* Service */
+.pulse-red{animation:pulsered 2s infinite}
+@keyframes pulsered{0%{box-shadow:0 0 0 0 rgba(239,68,68,.55)}70%{box-shadow:0 0 0 18px rgba(239,68,68,0)}100%{box-shadow:0 0 0 0 rgba(239,68,68,0)}}
+.timer-ring{stroke-dasharray:440;stroke-dashoffset:440;transition:stroke-dashoffset 2.4s cubic-bezier(.2,.8,.2,1)}
+.timer-ring.go{stroke-dashoffset:0}
+
+/* Floating WhatsApp */
+#waFloat{position:fixed;right:22px;bottom:22px;z-index:60;width:62px;height:62px;border-radius:999px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 30% 30%,#1b2537,#050811);color:#25D366;font-size:30px;border:1px solid rgba(212,175,55,.65);box-shadow:0 12px 30px -8px rgba(212,175,55,.45),0 0 22px rgba(37,211,102,.18) inset;transition:transform .3s}
+#waFloat:hover{transform:scale(1.08) rotate(-6deg)}
+#waFloat::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid rgba(212,175,55,.55);animation:ring 2s ease-out infinite}
+#waFloat .tip{position:absolute;right:76px;white-space:nowrap;background:rgba(5,8,17,.92);border:1px solid rgba(212,175,55,.35);padding:.5rem .8rem;border-radius:.6rem;font-size:.8rem;font-family:"Plus Jakarta Sans",sans-serif;opacity:0;transform:translateX(8px);transition:all .3s;pointer-events:none}
+#waFloat:hover .tip{opacity:1;transform:none}
+
+/* Toast & modal */
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,140%);z-index:80;transition:transform .45s cubic-bezier(.2,.8,.2,1);max-width:92vw}
+#toast.show{transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;z-index:70;display:none;align-items:center;justify-content:center;padding:1rem;background:rgba(2,4,10,.75);backdrop-filter:blur(6px)}
+.modal.open{display:flex}
+
+/* Mobile menu */
+#mobileMenu{transition:opacity .35s,visibility .35s}
+#mobileMenu.closed{opacity:0;visibility:hidden}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+@media(max-width:640px){
+  .shaft,.floor-scale{height:420px}
+}
+</style>
+</head>
+
+<body class="font-sans">
+
+<!-- =====================================================================
+     NAVIGATION
+     ===================================================================== -->
+<header id="nav" class="fixed top-0 inset-x-0 z-50 border-b border-transparent">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 h-20 flex items-center justify-between">
+    <a href="#top" class="flex items-center gap-3" aria-label="SANION ELEVATORS home">
+      <svg width="34" height="33" viewBox="0 0 48 46" aria-hidden="true" class="sanion-emblem">
+        <defs>
+          <linearGradient id="sgNav" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BAE6FD"/><stop offset=".5" stop-color="#38BDF8"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient>
+          <linearGradient id="spNav" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#1E3A8A"/></linearGradient>
+        </defs>
+        <path fill="url(#sgNav)" d="M24 1L46 18L39.6 23L24 11L8.4 23L2 18Z"/>
+        <path fill="url(#sgNav)" opacity=".9" d="M24 14L39 25.6L33.3 30L24 22.8L14.7 30L9 25.6Z"/>
+        <path fill="url(#spNav)" d="M24 26L33 33L28.3 36.6L24 33.3L19.7 36.6L15 33Z"/>
+        <path fill="url(#spNav)" d="M24 36.5L28.6 41L24 45.5L19.4 41Z"/>
+      </svg>
+      <div class="leading-none">
+        <div class="wordmark text-[1.2rem]">SANION</div>
+        <div class="wordmark-sub text-[.56rem] mt-1.5">ELEVATORS</div>
+      </div>
+    </a>
+    <nav class="hidden lg:flex items-center gap-8" aria-label="Primary">
+      <a href="#clients" class="nav-link" data-feature="clients" style="display:none">Clients</a>
+      <a href="#solutions" class="nav-link">Solutions</a>
+      <a href="#calculator" class="nav-link">Shaft Calculator</a>
+      <a href="#finishes" class="nav-link">Finishes</a>
+      <a href="#safety" class="nav-link">Safety</a>
+      <a href="#service" class="nav-link">24/7 Service</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="#quote" class="hidden md:inline-flex btn-gold !py-2.5 !px-5 text-sm"><i data-lucide="send" class="w-4 h-4"></i>Get Quote</a>
+      <button id="menuBtn" class="lg:hidden p-2 rounded-lg border border-slate-700 text-slate-200" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><i data-lucide="menu" class="w-6 h-6"></i></button>
+    </div>
+  </div>
+</header>
+
+<div id="mobileMenu" class="closed fixed inset-0 z-40 bg-obsidian/95 backdrop-blur-xl lg:hidden flex flex-col items-center justify-center gap-7">
+  <a href="#clients" class="font-display text-2xl text-slate-100" data-feature="clients" style="display:none">Clients</a>
+  <a href="#solutions" class="font-display text-2xl text-slate-100">Solutions</a>
+  <a href="#calculator" class="font-display text-2xl text-slate-100">Shaft Calculator</a>
+  <a href="#finishes" class="font-display text-2xl text-slate-100">Finishes</a>
+  <a href="#safety" class="font-display text-2xl text-slate-100">Safety</a>
+  <a href="#service" class="font-display text-2xl text-slate-100">24/7 Service</a>
+  <a href="#contact" class="font-display text-2xl text-slate-100">Contact</a>
+  <a href="#quote" class="btn-gold mt-4">Get Instant Quote</a>
+</div>
+
+<main id="top">
+
+<!-- =====================================================================
+     HERO + LIVE ELEVATOR
+     ===================================================================== -->
+<section id="hero" class="relative min-h-screen pt-28 pb-16 overflow-hidden" aria-label="Introduction">
+  <!-- Golden-hour metropolis: procedural SVG skyline (built by Scene.build) over a CSS sunset fallback -->
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-scene" id="heroScene"><div class="hero-grade"></div></div>
+  </div>
+
+  <div class="relative w-full">
+    <!-- Landmark brand lettering across the sunset sky -->
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 text-center">
+      <div class="eyebrow justify-center brand-fade" style="animation-delay:.2s">Est. Engineering Legacy · ISO 9001 Certified</div>
+      <h1 class="mt-6" aria-label="SANION ELEVATORS — Precision Vertical Mobility">
+        <span class="brand-depth" aria-hidden="true"><span class="brand-word">SANION</span></span>
+        <span class="brand-sub brand-fade" style="animation-delay:1.1s" aria-hidden="true">ELEVATORS</span>
+      </h1>
+      <p class="brand-tagline brand-fade" style="animation-delay:1.4s">PRECISION VERTICAL MOBILITY <span class="text-cobalt">•</span> UP TO 8 M/S &amp; 140M HIGH-RISE</p>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 mt-12 lg:mt-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+    <!-- Copy -->
+    <div class="lg:col-span-7 reveal">
+      <p class="hero-copy max-w-xl text-lg text-slate-200 leading-relaxed">
+        <span class="text-gold-light font-semibold">30+ years of engineering excellence</span> in elevator manufacturing, installation, modernization and maintenance — delivering speeds up to <span class="text-cobalt font-semibold">8 m/s</span>, high-rise installations up to <span class="text-cobalt font-semibold">140 m</span> and <span class="text-cobalt font-semibold">4.5-ton</span> heavy-duty capacity.
+      </p>
+      <div class="mt-9 flex flex-wrap gap-4">
+        <a href="#quote" class="btn-gold"><i data-lucide="sparkles" class="w-5 h-5"></i>Request a Quotation</a>
+        <a href="#calculator" class="btn-ghost" style="background:rgba(5,8,17,.55)"><i data-lucide="ruler" class="w-5 h-5"></i>Shaft Dimension Calculator</a>
+      </div>
+
+      <!-- Key stats -->
+      <div class="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-4">
+        <div class="glass gold-border p-4"><div class="stat-num text-3xl text-gold-metal"><span data-count="30">0</span>+</div><div class="text-[.7rem] uppercase tracking-[.16em] text-slate-400 mt-1">Years of Excellence</div></div>
+        <div class="glass gold-border p-4"><div class="stat-num text-3xl text-white"><span data-count="8">0</span><span class="text-base text-slate-400"> m/s</span></div><div class="text-[.7rem] uppercase tracking-[.16em] text-slate-400 mt-1">Max Rated Speed</div></div>
+        <div class="glass gold-border p-4"><div class="stat-num text-3xl text-white"><span data-count="140">0</span><span class="text-base text-slate-400"> m</span></div><div class="text-[.7rem] uppercase tracking-[.16em] text-slate-400 mt-1">High-Rise Travel</div></div>
+        <div class="glass gold-border p-4"><div class="stat-num text-3xl text-white"><span data-count="4.5" data-decimals="1">0</span><span class="text-base text-slate-400"> T</span></div><div class="text-[.7rem] uppercase tracking-[.16em] text-slate-400 mt-1">Heavy-Duty Capacity</div></div>
+      </div>
+    </div>
+
+    <!-- Live elevator -->
+    <div class="lg:col-span-5 reveal" style="transition-delay:.15s">
+      <div class="glass gold-border p-5 sm:p-6 relative" style="background:rgba(8,12,24,.82)">
+        <div class="flex items-center justify-between mb-4">
+          <div class="flex items-center gap-3">
+            <span data-emblem="30"></span>
+            <div class="leading-none">
+              <div class="wordmark text-[1.05rem]">SANION</div>
+              <div class="wordmark-sub text-[.5rem] mt-1.5">ELEVATORS</div>
+            </div>
+          </div>
+          <div class="text-right">
+            <div class="text-[.6rem] tracking-[.26em] uppercase text-slate-400 font-ui">Live Shaft · V3F Closed-Loop</div>
+            <span class="inline-flex items-center gap-2 mt-1 text-[.68rem] font-mono text-cobalt"><span class="w-2 h-2 rounded-full bg-cobalt animate-pulse shadow-[0_0_10px_#38BDF8]"></span>ONLINE · CAR A</span>
+          </div>
+        </div>
+
+        <!-- Digital indicator with branded header -->
+        <div class="dot-matrix rounded-xl border border-cobalt/30 bg-[#02040a] mb-4 overflow-hidden" aria-live="polite">
+          <div class="flex items-center justify-center gap-2 py-1.5 border-b border-cobalt/20 bg-[#050a18]">
+            <span data-emblem="12"></span><span class="font-ui font-extrabold text-[.58rem] tracking-[.34em] text-sky-300">SANION ELEVATORS</span>
+          </div>
+          <div class="px-5 py-3 flex items-center justify-between">
+            <div class="flex flex-col items-center gap-1" aria-hidden="true">
+              <i data-lucide="chevron-up" id="arrUp" class="dir-arrow off w-6 h-6"></i>
+              <i data-lucide="chevron-down" id="arrDown" class="dir-arrow off w-6 h-6"></i>
+            </div>
+            <div class="text-center">
+              <div id="floorDisplay" class="indicator text-5xl font-bold tracking-widest">G</div>
+              <div id="statusText" class="text-[.62rem] font-mono tracking-[.25em] text-slate-400 mt-1">DOORS OPEN</div>
+            </div>
+            <div class="text-right font-mono text-[.65rem] text-slate-400 leading-5">
+              <div>SPD <span id="speedTxt" class="text-cobalt">0.00</span> m/s</div>
+              <div>LOAD <span class="text-cobalt">36%</span></div>
+              <div>DRV <span class="text-gold-light">OK</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="shaft-wrap">
+          <div class="floor-scale" id="floorScale" aria-hidden="true"></div>
+          <div class="shaft" id="shaft" role="img" aria-label="Animated elevator shaft with car and counterweight">
+            <!-- Machine room: PMS gearless motor + traction & deflector sheaves -->
+            <div class="machine"><span class="tag">MRL · PMS GEARLESS</span></div>
+            <div class="motor" style="left:calc(13px + 32% + 18px)"></div>
+            <div class="sheave" id="sheaveCar" style="left:calc(13px + 32%)"></div>
+            <div class="sheave" id="sheaveCw" style="left:86%"></div>
+            <!-- Guide rails -->
+            <div class="rail" style="left:3px"></div>
+            <div class="rail" style="left:calc(13px + 64% + 3px)"></div>
+            <div class="rail cw-r" style="right:calc(7% - 6px)"></div>
+            <div class="rail cw-r" style="right:calc(21% + 3px)"></div>
+            <div id="landings"></div>
+            <!-- Steel traction ropes -->
+            <div class="ropes" id="rope" style="left:calc(13px + 32%)"></div>
+            <div class="ropes" id="cwRope" style="left:86%"></div>
+            <!-- Counterweight -->
+            <div class="cw" id="cw"></div>
+            <!-- Panoramic glass & brushed-gold car -->
+            <div class="car open" id="car">
+              <div class="crosshead"></div>
+              <span class="sgear l"></span><span class="sgear r"></span>
+              <div class="cab">
+                <div class="transom"><span data-emblem="10"></span><b>SANION ELEVATORS</b></div>
+                <div class="cab-in">
+                  <div class="view"></div>
+                  <div class="cones"></div>
+                  <div class="spots"><i></i><i></i><i></i></div>
+                  <div class="handrail"></div>
+                  <div class="person" style="left:30%;height:54%"></div>
+                  <div class="person" style="left:55%;height:49%"></div>
+                  <div class="floor-m"></div>
+                  <div class="glass-ref"></div>
+                  <div class="door l"></div><div class="door r"></div>
+                  <div class="seam"></div>
+                  <div class="glare"></div>
+                </div>
+              </div>
+              <div class="apron"></div>
+            </div>
+            <!-- Pit & PU buffers -->
+            <div class="pit"></div>
+            <span class="buffer" style="left:calc(13px + 22%)"></span><span class="buffer" style="left:calc(13px + 42%)"></span>
+            <span class="buffer" style="left:86%"></span>
+            <div class="shaft-glass"></div>
+          </div>
+        </div>
+
+        <div class="mt-5">
+          <div class="text-[.65rem] tracking-[.3em] uppercase text-slate-400 font-ui mb-3 text-center">Call the elevator</div>
+          <div class="flex justify-center gap-4" id="callBtns">
+            <button class="call-btn" data-floor="0" aria-label="Call to Ground floor">G</button>
+            <button class="call-btn" data-floor="10" aria-label="Call to floor 10">10</button>
+            <button class="call-btn" data-floor="25" aria-label="Call to floor 25">25</button>
+            <button class="call-btn" data-floor="40" aria-label="Call to floor 40">40</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+
+<!-- =====================================================================
+     CLIENTS (hidden — enable with showClients = TRUE in DEFAULT_CONFIG or Sheets "Settings")
+     ===================================================================== -->
+<section id="clients" class="relative py-24 bg-titanium/60" aria-labelledby="clientsTitle" data-feature="clients" style="display:none">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto reveal">
+      <div class="eyebrow justify-center">Prestigious Clients · Global Footprint</div>
+      <h2 id="clientsTitle" class="section-title text-4xl sm:text-5xl mt-5 text-white">Trusted by the Builders of <span class="text-gold-metal">Nations</span></h2>
+      <p class="mt-5 text-slate-400">From national space infrastructure to refinery complexes across the Gulf and Africa, SANION engineers vertical transportation for the world's most demanding environments.</p>
+    </div>
+  </div>
+
+  <div class="mt-14 space-y-5 reveal">
+    <div class="marquee"><div class="marquee-track" id="marqueeIndia"></div></div>
+    <div class="marquee rev"><div class="marquee-track" id="marqueeIntl"></div></div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     MANUFACTURING & R&D
+     ===================================================================== -->
+<section id="engineering" class="relative py-24 bg-titanium/60" aria-label="Manufacturing and R&amp;D">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-4 reveal">
+        <div class="eyebrow">Manufacturing &amp; R&amp;D</div>
+        <h3 class="section-title text-3xl mt-4 text-white">European Precision.<br><span class="text-gold-metal">Indian Engineering.</span></h3>
+        <p class="mt-5 text-slate-400 leading-relaxed">Every SANION component is fabricated on German &amp; Italian precision lines and driven by PLC-based V3F closed-loop vector control — cutting energy consumption by up to 40%. Our Continuous R&amp;D programme keeps every product line ahead of evolving safety codes.</p>
+        <div class="mt-8 glass gold-border p-6">
+          <div class="flex items-end gap-3">
+            <div class="stat-num text-6xl text-gold-metal"><span data-count="40">0</span>%</div>
+            <div class="pb-2 text-sm text-slate-300">power saving with V3F<br>closed-loop vector drives</div>
+          </div>
+          <div class="mt-4 h-2 rounded-full bg-slate-800 overflow-hidden"><div class="h-full w-[40%] bg-gradient-to-r from-cobalt to-sky-200 rounded-full"></div></div>
+        </div>
+      </div>
+      <div class="lg:col-span-8 grid sm:grid-cols-2 gap-5">
+        <div class="glass glass-hover p-6 reveal"><i data-lucide="badge-check" class="w-8 h-8 text-gold"></i><h4 class="font-ui font-bold text-lg mt-4 text-white">ISO 9001 Certified</h4><p class="text-sm text-slate-400 mt-2">Quality management audited from design and fabrication through installation and after-sales service.</p></div>
+        <div class="glass glass-hover p-6 reveal"><i data-lucide="layers" class="w-8 h-8 text-gold"></i><h4 class="font-ui font-bold text-lg mt-4 text-white">Salvagnini Sheet Metal</h4><p class="text-sm text-slate-400 mt-2">Italian automated panel-bending for perfectly true cabin panels, doors and landing frames.</p></div>
+        <div class="glass glass-hover p-6 reveal"><i data-lucide="bot" class="w-8 h-8 text-gold"></i><h4 class="font-ui font-bold text-lg mt-4 text-white">Kuka Robotic Welding</h4><p class="text-sm text-slate-400 mt-2">German robotic welding delivers repeatable, structurally consistent car frames and slings.</p></div>
+        <div class="glass glass-hover p-6 reveal"><i data-lucide="paint-bucket" class="w-8 h-8 text-gold"></i><h4 class="font-ui font-bold text-lg mt-4 text-white">Wegner Powder Coating</h4><p class="text-sm text-slate-400 mt-2">Uniform, corrosion-resistant finishes engineered for coastal, refinery and industrial atmospheres.</p></div>
+        <div class="glass glass-hover p-6 reveal"><i data-lucide="cpu" class="w-8 h-8 text-cobalt"></i><h4 class="font-ui font-bold text-lg mt-4 text-white">PLC-Based V3F Control</h4><p class="text-sm text-slate-400 mt-2">Closed-loop vector drives for jerk-free acceleration, precise levelling and self-diagnostics.</p></div>
+        <div class="glass glass-hover p-6 reveal"><i data-lucide="flask-conical" class="w-8 h-8 text-cobalt"></i><h4 class="font-ui font-bold text-lg mt-4 text-white">Continuous R&amp;D</h4><p class="text-sm text-slate-400 mt-2">In-house engineering refines drives, door operators and safety gear for every new project class.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     SOLUTIONS (FILTERABLE)
+     ===================================================================== -->
+<section id="solutions" class="relative py-24" aria-labelledby="solTitle">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 reveal">
+      <div class="max-w-2xl">
+        <div class="eyebrow">Comprehensive Elevator Solutions</div>
+        <h2 id="solTitle" class="section-title text-4xl sm:text-5xl mt-5 text-white">Engineered for Every <span class="text-gold-metal">Vertical</span></h2>
+      </div>
+      <div class="flex flex-wrap gap-2" id="solFilters" role="tablist" aria-label="Filter solutions">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="chip" data-filter="passenger" role="tab" aria-selected="false">Passenger</button>
+        <button class="chip" data-filter="healthcare" role="tab" aria-selected="false">Healthcare</button>
+        <button class="chip" data-filter="residential" role="tab" aria-selected="false">Residential</button>
+        <button class="chip" data-filter="commercial" role="tab" aria-selected="false">Commercial</button>
+        <button class="chip" data-filter="industrial" role="tab" aria-selected="false">Industrial</button>
+      </div>
+    </div>
+    <div class="mt-12 grid md:grid-cols-2 xl:grid-cols-3 gap-6" id="solGrid"></div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     CIVIL & SHAFT DIMENSION CALCULATOR
+     ===================================================================== -->
+<section id="calculator" class="relative py-24 bg-titanium/60" aria-labelledby="calcTitle">
+  <div class="absolute inset-0 grid-bg opacity-40" aria-hidden="true"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto reveal">
+      <div class="eyebrow justify-center">For Builders &amp; Architects</div>
+      <h2 id="calcTitle" class="section-title text-4xl sm:text-5xl mt-5 text-white">Civil &amp; Shaft <span class="text-gold-metal">Dimension Calculator</span></h2>
+      <p class="mt-5 text-slate-400">Select a lift category and capacity to instantly see entrance, car, hoistway and machine-room dimensions — then share the specification with your team on WhatsApp.</p>
+    </div>
+
+    <div class="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <!-- Inputs -->
+      <div class="lg:col-span-4 glass gold-border p-6 reveal">
+        <label class="label" for="calcType">Lift Category</label>
+        <select id="calcType" class="field">
+          <option value="center">Passenger Lift (Center Opening)</option>
+          <option value="telescopic">Passenger Lift (Telescopic Door)</option>
+          <option value="hospital">Hospital Stretcher Lift</option>
+        </select>
+        <label class="label mt-5" for="calcCap">Capacity (Persons)</label>
+        <select id="calcCap" class="field"></select>
+
+        <div class="mt-6 p-4 rounded-xl bg-obsidian/70 border border-slate-800 text-sm text-slate-400 space-y-1.5">
+          <div class="flex justify-between"><span>Rated Load</span><span id="outLoad" class="font-mono text-slate-100">—</span></div>
+          <div class="flex justify-between"><span>Door Type</span><span id="outDoor" class="font-mono text-slate-100 text-right">—</span></div>
+          <div class="flex justify-between"><span>Drive</span><span class="font-mono text-slate-100">V3F Closed-Loop</span></div>
+        </div>
+
+        <button id="shareSpecs" class="btn-gold w-full mt-6"><i class="fa-brands fa-whatsapp text-xl"></i>Share Specs on WhatsApp</button>
+        <button id="copySpecs" class="btn-ghost w-full mt-3 !py-3"><i data-lucide="copy" class="w-4 h-4"></i>Copy Specification</button>
+        <p class="text-[.7rem] text-slate-500 mt-4 leading-relaxed">Indicative layout data for preliminary planning. Final civil drawings are issued by SANION engineering after site survey.</p>
+      </div>
+
+      <!-- Outputs -->
+      <div class="lg:col-span-8 grid gap-6 reveal" style="transition-delay:.1s">
+        <div class="grid sm:grid-cols-3 gap-4">
+          <div class="dim-card"><div class="label !mb-1">Entrance Width</div><div class="dim-val" id="dEntrance">—</div></div>
+          <div class="dim-card"><div class="label !mb-1">Car Size A × B</div><div class="dim-val" id="dCar">—</div></div>
+          <div class="dim-card"><div class="label !mb-1">Hoistway X × Y</div><div class="dim-val" id="dHoist">—</div></div>
+          <div class="dim-card"><div class="label !mb-1">Machine Room MA × MB</div><div class="dim-val" id="dMR">—</div></div>
+          <div class="dim-card"><div class="label !mb-1">Pit Depth</div><div class="dim-val" id="dPit">—</div></div>
+          <div class="dim-card"><div class="label !mb-1">Overhead</div><div class="dim-val" id="dOH">—</div></div>
+        </div>
+        <!-- Plan schematic -->
+        <div class="glass p-6">
+          <div class="flex items-center justify-between mb-3">
+            <div class="font-ui font-bold text-white flex items-center gap-2"><i data-lucide="scan" class="w-4 h-4 text-cobalt"></i>Hoistway Plan View (to scale)</div>
+            <div class="text-[.7rem] font-mono text-slate-500">mm</div>
+          </div>
+          <svg id="planSvg" viewBox="0 0 640 340" class="w-full h-auto" role="img" aria-label="Hoistway plan schematic"></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     CABIN FINISHES & COP/LOP VISUALIZER
+     ===================================================================== -->
+<section id="finishes" class="relative py-24" aria-labelledby="finTitle">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-3xl reveal">
+      <div class="eyebrow">Cabin Finishes &amp; Fixtures</div>
+      <h2 id="finTitle" class="section-title text-4xl sm:text-5xl mt-5 text-white">Design Your <span class="text-gold-metal">Signature Cabin</span></h2>
+      <p class="mt-5 text-slate-400">Preview premium cabin finishes alongside our glass-touch Car Operating Panels (COP) and Landing Operating Panels (LOP).</p>
+    </div>
+
+    <div class="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-3 space-y-3 reveal" id="finishList" role="radiogroup" aria-label="Cabin finish"></div>
+
+      <div class="lg:col-span-5 reveal" style="transition-delay:.08s">
+        <div class="cabin-stage" id="cabinStage">
+          <div class="cabin" id="cabin" aria-label="Cabin preview">
+            <div class="plane back" id="cBack"></div>
+            <div class="skyline-view"></div>
+            <div class="plane back-shade"></div>
+            <div class="light-pools"></div>
+            <div class="plane left" id="cLeft"></div>
+            <div class="plane left-shade"></div>
+            <div class="plane right" id="cRight"></div>
+            <div class="plane right-shade"></div>
+            <div class="plane ceil"></div>
+            <div class="cove"></div>
+            <div class="plane floor" id="cFloor"></div>
+            <div class="plane floor-gloss"></div>
+            <div class="floor-shadow"></div>
+            <div class="lights"><span></span><span></span><span></span><span></span></div>
+            <div class="rail-h"></div>
+            <div class="mirror-sheen" id="cSheen"></div>
+            <div class="cop-mini" id="copMini"><span data-emblem="9"></span><i></i><i></i><i></i><i></i></div>
+            <div class="portal"></div>
+          </div>
+        </div>
+        <div class="flex justify-center gap-2 mt-5" id="floorOpts" role="radiogroup" aria-label="Cabin floor"></div>
+        <div class="text-center mt-5">
+          <div id="finishName" class="font-display text-2xl text-gold-light">Titanium Gold Finish</div>
+          <div id="finishDesc" class="text-sm text-slate-400 mt-1"></div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-4 reveal" style="transition-delay:.16s">
+        <div class="glass p-6">
+          <div class="flex items-center justify-between">
+            <div class="font-ui font-bold text-white">Glass Touch COP / LOP</div>
+            <div class="flex gap-1 p-1 rounded-lg bg-obsidian border border-slate-800" role="radiogroup" aria-label="Panel glass colour">
+              <button class="px-3 py-1 rounded-md text-xs font-semibold panel-color bg-gold text-black" data-color="black" aria-pressed="true">Black</button>
+              <button class="px-3 py-1 rounded-md text-xs font-semibold panel-color text-slate-300" data-color="white" aria-pressed="false">White</button>
+            </div>
+          </div>
+          <div class="flex gap-1 p-1 rounded-lg bg-obsidian border border-slate-800 mt-3 w-max" role="radiogroup" aria-label="Display type">
+            <button class="px-3 py-1 rounded-md text-xs font-semibold disp-type bg-cobalt text-black" data-disp="dot" aria-pressed="true">Dot-Matrix</button>
+            <button class="px-3 py-1 rounded-md text-xs font-semibold disp-type text-slate-300" data-disp="lcd" aria-pressed="false">LCD</button>
+          </div>
+          <div class="mt-6 flex flex-wrap items-start justify-center gap-6">
+            <div class="cop black" id="cop">
+              <div class="cop-brand"><span data-emblem="18"></span><span class="wordmark">SANION</span></div>
+              <div class="display dot" id="copDisplay"><span class="disp-text" id="copArrow">▲</span><span class="disp-text" id="copFloor">G</span></div>
+              <div class="cop-keys" id="copKeys"></div>
+              <div class="mt-3 grid grid-cols-3 gap-2 text-[.6rem] font-bold text-center opacity-70"><span>◀|▶</span><span>▶|◀</span><span class="text-gold">🔔</span></div>
+            </div>
+            <div class="lop black cop" id="lop">
+              <span data-emblem="16"></span>
+              <div class="text-[.55rem] tracking-[.2em] opacity-70 -mt-1">LOP</div>
+              <div class="display dot !h-10 !w-full !mb-0" id="lopDisplay"><span class="disp-text !text-xl" id="lopFloor">G</span></div>
+              <button class="lop-btn" data-dir="up" aria-label="Hall call up">▲</button>
+              <button class="lop-btn" data-dir="down" aria-label="Hall call down">▼</button>
+            </div>
+          </div>
+          <p class="text-xs text-slate-500 mt-5 text-center">Tap the buttons — touch-sensitive with cobalt halo feedback.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     SAFETY & DRIVE TECHNOLOGY
+     ===================================================================== -->
+<section id="safety" class="relative py-24 bg-titanium/60" aria-labelledby="safTitle">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto reveal">
+      <div class="eyebrow justify-center">Advanced Safety &amp; Drive Technology</div>
+      <h2 id="safTitle" class="section-title text-4xl sm:text-5xl mt-5 text-white">Safety Is <span class="text-gold-metal">Non-Negotiable</span></h2>
+      <p class="mt-5 text-slate-400">Multi-layered protection systems engineered into every SANION elevator as standard.</p>
+    </div>
+    <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-5" id="safetyGrid"></div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     STAR PERFORMERS (Google Sheets driven)
+     ===================================================================== -->
+<section id="team" class="relative py-24" aria-labelledby="starTitle">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 reveal">
+      <div>
+        <div class="eyebrow">The People Behind Every Ride</div>
+        <h2 id="starTitle" class="section-title text-4xl sm:text-5xl mt-5 text-white">Quarterly <span class="text-gold-metal">Star Performers</span></h2>
+        <p class="mt-3 text-slate-400" id="starQuarter">Celebrating field excellence this quarter.</p>
+      </div>
+      <div class="flex gap-3">
+        <button class="call-btn !w-12 !h-12" id="starPrev" aria-label="Previous performer"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+        <button class="call-btn !w-12 !h-12" id="starNext" aria-label="Next performer"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+      </div>
+    </div>
+    <div class="mt-12 stars-viewport reveal" id="starsViewport" aria-roledescription="carousel">
+      <div class="stars-track" id="starsTrack"></div>
+    </div>
+    <div class="flex justify-center gap-2 mt-8" id="starDots"></div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     24/7 SERVICE + EMERGENCY + BROCHURE
+     ===================================================================== -->
+<section id="service" class="relative py-24 bg-titanium/60 overflow-hidden" aria-labelledby="svcTitle">
+  <div class="absolute -right-40 top-10 w-[520px] h-[520px] rounded-full" style="background:radial-gradient(circle,rgba(239,68,68,.08),transparent 60%)" aria-hidden="true"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+    <div class="reveal">
+      <div class="eyebrow">Service &amp; Maintenance</div>
+      <h2 id="svcTitle" class="section-title text-4xl sm:text-5xl mt-5 text-white">24×7 Support.<br><span class="text-gold-metal">180-Minute Guarantee.</span></h2>
+      <p class="mt-5 text-slate-400 leading-relaxed">Our dedicated service network provides round-the-clock emergency evacuation support and a guaranteed technician response within 180 minutes — backed by comprehensive AMC, modernization and genuine spare-parts programmes.</p>
+      <div class="mt-8 grid sm:grid-cols-2 gap-4">
+        <div class="glass p-5 flex gap-4"><i data-lucide="siren" class="w-7 h-7 text-red-400 shrink-0"></i><div><div class="font-ui font-bold text-white">24×7 Emergency Evacuation</div><div class="text-sm text-slate-400 mt-1">Trained rescue teams on call, every hour of every day.</div></div></div>
+        <div class="glass p-5 flex gap-4"><i data-lucide="wrench" class="w-7 h-7 text-gold shrink-0"></i><div><div class="font-ui font-bold text-white">Comprehensive AMC</div><div class="text-sm text-slate-400 mt-1">Preventive maintenance by certified technicians.</div></div></div>
+        <div class="glass p-5 flex gap-4"><i data-lucide="refresh-ccw" class="w-7 h-7 text-cobalt shrink-0"></i><div><div class="font-ui font-bold text-white">Modernization</div><div class="text-sm text-slate-400 mt-1">Upgrade legacy lifts to V3F drives &amp; modern safety.</div></div></div>
+        <div class="glass p-5 flex gap-4"><i data-lucide="package-check" class="w-7 h-7 text-cobalt shrink-0"></i><div><div class="font-ui font-bold text-white">Genuine Spares</div><div class="text-sm text-slate-400 mt-1">Original components for longer equipment life.</div></div></div>
+      </div>
+      <div class="mt-9 flex flex-wrap gap-4">
+        <button id="emergencyBtn" class="pulse-red inline-flex items-center gap-3 px-6 py-4 rounded-xl font-ui font-bold text-white bg-gradient-to-r from-red-600 to-rose-500"><i data-lucide="triangle-alert" class="w-5 h-5"></i>Emergency Breakdown Alert</button>
+        <a id="brochureBtn" href="#" class="btn-ghost"><i data-lucide="file-down" class="w-5 h-5"></i>Download Technical Brochure (PDF)</a>
+      </div>
+    </div>
+
+    <div class="reveal flex justify-center" style="transition-delay:.12s">
+      <div class="glass gold-border p-10 text-center relative">
+        <svg width="260" height="260" viewBox="0 0 160 160" class="mx-auto" aria-hidden="true">
+          <circle cx="80" cy="80" r="70" stroke="rgba(148,163,184,.15)" stroke-width="6" fill="none"/>
+          <circle id="timerRing" class="timer-ring" cx="80" cy="80" r="70" stroke="url(#ringG)" stroke-width="6" fill="none" stroke-linecap="round" transform="rotate(-90 80 80)"/>
+          <defs><linearGradient id="ringG"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#D4AF37"/></linearGradient></defs>
+        </svg>
+        <div class="absolute inset-0 flex flex-col items-center justify-center">
+          <div class="stat-num text-6xl text-gold-metal"><span data-count="180">0</span></div>
+          <div class="font-ui text-xs tracking-[.3em] uppercase text-slate-400 mt-1">Minutes</div>
+          <div class="text-sm text-slate-300 mt-2">Guaranteed Response</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     SMART WHATSAPP QUOTATION BUILDER
+     ===================================================================== -->
+<section id="quote" class="relative py-24" aria-labelledby="quoteTitle">
+  <div class="max-w-6xl mx-auto px-5 lg:px-8 grid lg:grid-cols-5 gap-10">
+    <div class="lg:col-span-2 reveal">
+      <div class="eyebrow">Instant Quotation</div>
+      <h2 id="quoteTitle" class="section-title text-4xl mt-5 text-white">Build Your <span class="text-gold-metal">Enquiry</span> in 30 Seconds</h2>
+      <p class="mt-5 text-slate-400">Fill in your project details and we'll open WhatsApp with a structured enquiry ready to send — our engineering team responds with a tailored proposal.</p>
+      <ul class="mt-8 space-y-4 text-sm text-slate-300">
+        <li class="flex gap-3"><i data-lucide="check-circle-2" class="w-5 h-5 text-gold shrink-0"></i>Free site survey &amp; civil layout drawings</li>
+        <li class="flex gap-3"><i data-lucide="check-circle-2" class="w-5 h-5 text-gold shrink-0"></i>Transparent, itemised commercial proposal</li>
+        <li class="flex gap-3"><i data-lucide="check-circle-2" class="w-5 h-5 text-gold shrink-0"></i>Direct line to a senior project engineer</li>
+      </ul>
+      <a id="callLink" href="#" class="mt-8 inline-flex items-center gap-3 text-gold-light font-ui font-semibold"><i data-lucide="phone" class="w-5 h-5"></i><span data-bind="displayPhone">+91 9074794787</span></a>
+    </div>
+
+    <form id="quoteForm" class="lg:col-span-3 glass gold-border p-6 sm:p-8 grid sm:grid-cols-2 gap-x-5 gap-y-2 reveal" novalidate autocomplete="on">
+      <!-- Honeypot: hidden from humans, bots tend to fill it -->
+      <div class="hp-field" aria-hidden="true">
+        <label for="hpWebsite">Website</label>
+        <input type="text" id="hpWebsite" name="website" tabindex="-1" autocomplete="off" />
+      </div>
+
+      <div><label class="label" for="qName">Full Name *</label><input id="qName" name="name" class="field" maxlength="60" autocomplete="name" placeholder="Your name" /><div class="err" data-err="qName"></div></div>
+      <div><label class="label" for="qCompany">Company / Project *</label><input id="qCompany" name="company" class="field" maxlength="100" autocomplete="organization" placeholder="e.g. Ruby Heights" /><div class="err" data-err="qCompany"></div></div>
+      <div><label class="label" for="qCity">City *</label><input id="qCity" name="city" class="field" maxlength="60" autocomplete="address-level2" placeholder="e.g. Thane" /><div class="err" data-err="qCity"></div></div>
+      <div><label class="label" for="qPhone">Mobile (optional)</label><input id="qPhone" name="phone" class="field" maxlength="15" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile" /><div class="err" data-err="qPhone"></div></div>
+      <div><label class="label" for="qType">Lift Type *</label>
+        <select id="qType" name="liftType" class="field">
+          <option value="">Select lift type</option>
+          <option>Traction Passenger Elevator</option>
+          <option>Hospital &amp; Stretcher Elevator</option>
+          <option>MRL Gearless Elevator</option>
+          <option>Panoramic Glass Capsule Elevator</option>
+          <option>Hydraulic / Home Elevator</option>
+          <option>Heavy-Duty Goods / Industrial Lift</option>
+          <option>Modernization of Existing Lift</option>
+          <option>AMC / Maintenance Contract</option>
+        </select><div class="err" data-err="qType"></div></div>
+      <div><label class="label" for="qFloors">Number of Floors *</label><select id="qFloors" name="floors" class="field"></select><div class="err" data-err="qFloors"></div></div>
+      <div><label class="label" for="qCap">Passenger Capacity *</label>
+        <select id="qCap" name="capacity" class="field">
+          <option value="">Select capacity</option>
+          <option>4 Persons (272 kg)</option><option>6 Persons (408 kg)</option><option>8 Persons (544 kg)</option><option>10 Persons (680 kg)</option><option>13 Persons (884 kg)</option><option>16 Persons (1088 kg)</option><option>20 Persons (1360 kg)</option><option>26 Persons (1768 kg)</option><option>Goods: 1 – 2 Ton</option><option>Goods: 2 – 4.5 Ton</option><option>Not sure — need advice</option>
+        </select><div class="err" data-err="qCap"></div></div>
+      <div><label class="label" for="qDoor">Door Type *</label>
+        <select id="qDoor" name="doorType" class="field">
+          <option value="">Select door type</option>
+          <option>Center Opening Auto Door</option><option>Telescopic Auto Door</option><option>Glass Auto Door</option><option>Manual Swing Door</option><option>Imperforate / Collapsible Gate</option><option>Not sure — need advice</option>
+        </select><div class="err" data-err="qDoor"></div></div>
+      <div class="sm:col-span-2"><label class="label" for="qNotes">Additional Notes</label><textarea id="qNotes" name="notes" rows="3" maxlength="400" class="field resize-none" placeholder="Timeline, building status, special requirements…"></textarea></div>
+
+      <div class="sm:col-span-2 mt-3">
+        <button type="submit" id="quoteSubmit" class="btn-gold w-full !py-4 text-base"><i class="fa-brands fa-whatsapp text-2xl"></i>Send Instant Enquiry via WhatsApp</button>
+        <p id="quoteStatus" class="text-xs text-slate-500 mt-3 text-center" role="status" aria-live="polite">Your details are used only to respond to this enquiry.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- =====================================================================
+     OFFICES (dynamic from JSON / Google Sheets "Branches")
+     ===================================================================== -->
+<section id="contact" class="relative py-24 bg-titanium/60" aria-labelledby="contactTitle">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto reveal">
+      <div class="eyebrow justify-center">Our Presence</div>
+      <h2 id="contactTitle" class="section-title text-4xl sm:text-5xl mt-5 text-white">Visit <span class="text-gold-metal">SANION</span></h2>
+    </div>
+    <div id="branchGrid" class="mt-14 flex flex-wrap justify-center gap-6"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- =====================================================================
+     FOOTER
+     ===================================================================== -->
+<footer class="border-t border-slate-800/80 pt-16 pb-10">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 grid md:grid-cols-4 gap-10">
+    <div class="md:col-span-2">
+      <a href="#top" class="inline-flex items-center gap-4" aria-label="SANION ELEVATORS home">
+        <svg width="52" height="58" viewBox="0 0 48 54" aria-hidden="true" class="sanion-emblem">
+        <defs>
+          <linearGradient id="sgFoot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BAE6FD"/><stop offset=".5" stop-color="#38BDF8"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient>
+          <linearGradient id="spFoot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#1E3A8A"/></linearGradient>
+        </defs>
+        <path fill="url(#sgFoot)" d="M24 1L46 18L39.6 23L24 11L8.4 23L2 18Z"/>
+        <path fill="url(#sgFoot)" opacity=".9" d="M24 14L39 25.6L33.3 30L24 22.8L14.7 30L9 25.6Z"/>
+        <path fill="url(#spFoot)" d="M24 26L33 33L28.3 36.6L24 33.3L19.7 36.6L15 33Z"/>
+        <path fill="url(#spFoot)" d="M24 36.5L28.6 41L24 45.5L19.4 41Z"/>
+        <line x1="24" y1="45.5" x2="24" y2="54" stroke="url(#spFoot)" stroke-width="1.2"/>
+      </svg>
+        <div class="leading-none">
+          <div class="wordmark text-[2rem]">SANION</div>
+          <div class="wordmark-sub text-[.72rem] mt-2">ELEVATORS</div>
+        </div>
+      </a>
+      <p class="text-slate-400 mt-4 max-w-md text-sm leading-relaxed">Manufacturing, installation, modernization and maintenance of passenger, hospital, MRL, panoramic, home and heavy-duty industrial elevators. ISO 9001 certified.</p>
+    </div>
+    <div>
+      <div class="label">Explore</div>
+      <ul class="space-y-2 text-sm text-slate-300">
+        <li><a href="#solutions" class="hover:text-gold-light">Solutions</a></li>
+        <li><a href="#calculator" class="hover:text-gold-light">Shaft Calculator</a></li>
+        <li><a href="#finishes" class="hover:text-gold-light">Cabin Finishes</a></li>
+        <li><a href="#service" class="hover:text-gold-light">24/7 Service</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="label">Reach Us</div>
+      <ul class="space-y-2 text-sm text-slate-300">
+        <li class="flex gap-2"><i data-lucide="phone" class="w-4 h-4 text-gold mt-0.5"></i><a id="footPhone" href="#" data-bind="displayPhone">+91 9074794787</a></li>
+        <li class="flex gap-2" id="footEmailRow" style="display:none"><i data-lucide="mail" class="w-4 h-4 text-gold mt-0.5"></i><a id="footEmail" href="#"></a></li>
+        <li class="flex gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-gold mt-0.5 shrink-0"></i><span id="footAddress"></span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="divider-gold max-w-7xl mx-auto mt-12"></div>
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 mt-6 flex flex-col sm:flex-row justify-between gap-3 text-xs text-slate-500">
+    <span>© <span id="year"></span> <span data-bind="companyName">SANION ELEVATORS</span>. All rights reserved.</span>
+    <span>Precision Vertical Mobility</span>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a id="waFloat" href="#" target="_blank" rel="noopener noreferrer" aria-label="Chat with SANION on WhatsApp"><i class="fa-brands fa-whatsapp"></i><span class="tip">Chat with an engineer</span></a>
+
+<!-- Emergency modal -->
+<div class="modal" id="emModal" role="dialog" aria-modal="true" aria-labelledby="emTitle">
+  <div class="glass gold-border w-full max-w-md p-6 sm:p-7 relative">
+    <button class="absolute top-4 right-4 text-slate-400 hover:text-white" data-close aria-label="Close"><i data-lucide="x" class="w-5 h-5"></i></button>
+    <div class="flex items-center gap-3"><span class="w-11 h-11 rounded-xl bg-red-500/15 border border-red-500/40 flex items-center justify-center text-red-400"><i data-lucide="siren" class="w-6 h-6"></i></span><h3 id="emTitle" class="font-display text-xl text-white">Emergency Breakdown Alert</h3></div>
+    <p class="text-sm text-slate-400 mt-3">If someone is trapped, stay calm and use the in-car alarm. For fire or medical emergencies call <b class="text-white">112</b> first.</p>
+    <form id="emForm" class="mt-5 space-y-3" novalidate>
+      <div class="hp-field" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off" /></div>
+      <div><label class="label" for="emSite">Site / Building Name *</label><input id="emSite" class="field" maxlength="100" /><div class="err" data-err="emSite"></div></div>
+      <div><label class="label" for="emLoc">Location / Area *</label><input id="emLoc" class="field" maxlength="100" /><div class="err" data-err="emLoc"></div></div>
+      <div><label class="label" for="emIssue">Situation *</label>
+        <select id="emIssue" class="field"><option>Passenger trapped inside</option><option>Lift stopped between floors</option><option>Doors not opening / closing</option><option>Abnormal noise / vibration</option><option>Lift not responding</option><option>Other breakdown</option></select></div>
+      <button type="submit" class="w-full mt-2 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl font-ui font-bold text-white bg-gradient-to-r from-red-600 to-rose-500"><i class="fa-brands fa-whatsapp text-xl"></i>Send Emergency Alert</button>
+      <a id="emCall" href="#" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-ui font-semibold text-red-200 border border-red-500/40"><i data-lucide="phone-call" class="w-4 h-4"></i>Call Service Line</a>
+    </form>
+  </div>
+</div>
+
+<!-- Toast -->
+<div id="toast" role="status" aria-live="polite" class="glass gold-border px-5 py-3 text-sm text-slate-100 flex items-center gap-3"><i data-lucide="info" class="w-4 h-4 text-gold"></i><span id="toastMsg"></span></div>
+
+<script>
+/* =========================================================================
+   SANION ELEVATORS — Front-end Application
+   -------------------------------------------------------------------------
+   1. DEFAULT_CONFIG   → edit here OR in Google Sheets "Settings" tab.
+   2. API_URL          → paste your Apps Script Web App URL to go live.
+   Everything works offline with DEFAULT_CONFIG if API_URL is empty.
+   ========================================================================= */
+'use strict';
+
+/** Google Apps Script Web App URL (ends with /exec). Leave '' for standalone mode. */
+const API_URL = '';
+
+/** Site-wide defaults. Any key present in the Sheets "Settings" tab overrides these. */
+const DEFAULT_CONFIG = {
+  companyName: 'SANION ELEVATORS',
+  whatsappNumber: '919074794787',          // digits only, with country code
+  displayPhone: '+91 9074794787',
+  callNumber: '+919074794787',             // used for tel: links
+  email: '',                               // e.g. info@sanionelevators.com (hidden if blank)
+  brochureUrl: '',                         // public PDF link (Google Drive / site path)
+  headOfficeAddress: '1102/C, Ruby, DPN, Shil Road, Navi Mumbai, Thane - 400 612, Maharashtra, India',
+  mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Ruby+DPN+Shil+Road+Thane+400612',
+  quarterLabel: 'Q4 2026',
+  enquiryCooldownSec: 30,
+  showClients: false                       // TRUE shows the Clients section (Sheets: Settings → showClients)
+};
+
+/** Default office list. ONLY the Thane Head Office is shown until Sheets adds more rows. */
+const DEFAULT_BRANCHES = [
+  { name: 'Head Office', type: 'Head Office', address: DEFAULT_CONFIG.headOfficeAddress, city: 'Thane', phone: DEFAULT_CONFIG.displayPhone, email: '', mapUrl: DEFAULT_CONFIG.mapsUrl }
+];
+
+/** Placeholder star performers — replaced automatically by the "Star_Employees" sheet. */
+const DEFAULT_STARS = [
+  { name: 'Field Engineer', role: 'Senior Installation Engineer', achievement: 'Commissioned 6 high-speed cars ahead of schedule', badge: 'Installation Excellence', photo: '' },
+  { name: 'Service Technician', role: 'Breakdown Response Lead', achievement: 'Average response under 90 minutes all quarter', badge: 'Rapid Response', photo: '' },
+  { name: 'Modernization Specialist', role: 'V3F Retrofit Engineer', achievement: 'Upgraded 12 legacy lifts with zero rework', badge: 'Zero Defect', photo: '' },
+  { name: 'Safety Supervisor', role: 'HSE & Quality Lead', achievement: '100% safety audit score across refinery sites', badge: 'Safety Champion', photo: '' }
+];
+
+/* -------------------------------------------------------------------------
+   Static content data
+   ------------------------------------------------------------------------- */
+const CLIENTS_INDIA = [
+  ['ISRO', 'Mahendragiri'], ['BPCL', 'Bharat Petroleum'], ['IOCL', 'Indian Oil'], ['HPCL', 'Hindustan Petroleum'],
+  ['L&T', 'Larsen & Toubro'], ['EIL', 'Engineers India Ltd.'], ['AFCONS', 'Afcons Infrastructure Ltd.'], ['TECHNIP', 'Energy Projects'], ['HMEL', 'HPCL-Mittal Energy']
+];
+const CLIENTS_INTL = [
+  ['ORPIC', 'Liwa Project · Oman'], ['ADNOC', 'Das Island · Abu Dhabi'], ['INDORAMA', 'Fertilizer Project'], ['DANGOTE', 'Refinery Complex']
+];
+
+const SOLUTIONS = [
+  { title: 'Traction Passenger Elevators', icon: 'building-2', cats: ['passenger', 'commercial'], desc: 'High-performance geared and gearless traction lifts for residential towers, offices and hotels.', specs: ['0.65 – 8.0 m/s', '6 – 20+ Persons', 'Center & Telescopic Auto Doors'] },
+  { title: 'Hospital & Stretcher Elevators', icon: 'heart-pulse', cats: ['healthcare'], desc: 'Jerk-free V3F ride quality with wide openings and deep cars for stretchers and beds.', specs: ['10 – 26 Persons', '680 – 1768 kg', 'Wide Telescopic Openings'] },
+  { title: 'MRL Gearless Elevators', icon: 'leaf', cats: ['passenger', 'residential', 'commercial'], desc: 'Machine Room-Less design with eco-efficient PMS motors — frees roof space and saves energy.', specs: ['1.0 – 1.5 m/s', '6 – 20 Persons', 'PMS Gearless Motor'] },
+  { title: 'Panoramic Glass Capsule Elevators', icon: 'gem', cats: ['commercial'], desc: '360-degree architectural glass cabins that turn malls, hotels and corporate atriums into landmarks.', specs: ['360° Glass Cabin', 'Custom Capsule Profiles', 'Atrium & Facade Mount'] },
+  { title: 'Hydraulic & Home Elevators', icon: 'home', cats: ['residential'], desc: 'Smooth, quiet low-rise solutions for bungalows, villas and commercial spaces.', specs: ['0.5 – 1.0 m/s', '6 – 12 Persons', 'Low Pit & Headroom'] },
+  { title: 'Heavy-Duty Goods & Industrial Lifts', icon: 'container', cats: ['industrial'], desc: 'Rugged goods, rack & pinion and flame-proof customised elevators for plants and refineries.', specs: ['Up to 4.5 Ton', 'Rack & Pinion', 'Flame-Proof Options'] }
+];
+
+const SAFETY = [
+  ['battery-charging', 'Automatic Rescue Device (ARD)', 'On power failure, the car travels to the nearest floor and opens its doors automatically.'],
+  ['scan-line', 'Full-Height Infrared Light Curtain', 'Dense infrared beams across the full door height re-open doors before contact.'],
+  ['gauge', 'Over Speed Governor & Rope Breakage Protection', 'Mechanical governor engages safety gear instantly on over-speed or rope failure.'],
+  ['weight', 'Overload Audio-Visual Sensor', 'Audible and visual warning prevents travel when the rated load is exceeded.'],
+  ['grip-horizontal', 'Slotless SS Door Sills', 'Stainless steel sills without debris slots for smoother, safer door operation.'],
+  ['bell-ring', 'Emergency Alarm & Push-to-Talk', 'Two-way intercom and alarm keep passengers connected to building security.'],
+  ['shield', 'PU Buffers', 'Polyurethane energy-absorbing buffers cushion the car and counterweight in the pit.'],
+  ['cpu', 'Self-Diagnostic V3F PLC Controller', 'Continuous fault logging and diagnostics for faster, smarter maintenance.']
+];
+
+/**
+ * Civil dimension tables (mm). Keyed by category → persons.
+ * e = entrance width, car = [A, B], hoist = [X, Y], mr = [MA, MB].
+ * Edit these values to match your latest technical brochure.
+ */
+const DIMENSIONS = {
+  center: {
+    label: 'Passenger Lift (Center Opening)', door: 'Center Opening Auto',
+    rows: {
+      6:  { e: 800,  car: [1100, 1000], hoist: [1750, 1600], mr: [2000, 3500] },
+      8:  { e: 800,  car: [1300, 1100], hoist: [1900, 1700], mr: [2200, 3500] },
+      10: { e: 900,  car: [1400, 1250], hoist: [2050, 1850], mr: [2400, 3800] },
+      13: { e: 900,  car: [1600, 1400], hoist: [2250, 2000], mr: [2600, 4000] },
+      16: { e: 1000, car: [1800, 1500], hoist: [2450, 2150], mr: [2800, 4200] },
+      20: { e: 1100, car: [2000, 1700], hoist: [2700, 2350], mr: [3000, 4500] }
+    }
+  },
+  telescopic: {
+    label: 'Passenger Lift (Telescopic Door)', door: 'Telescopic (Side Opening) Auto',
+    rows: {
+      6:  { e: 800,  car: [1100, 1000], hoist: [1600, 1700], mr: [2000, 3500] },
+      8:  { e: 800,  car: [1300, 1100], hoist: [1800, 1800], mr: [2200, 3500] },
+      10: { e: 900,  car: [1400, 1250], hoist: [1900, 1950], mr: [2400, 3800] },
+      13: { e: 1000, car: [1600, 1400], hoist: [2150, 2100], mr: [2600, 4000] },
+      16: { e: 1100, car: [1800, 1500], hoist: [2350, 2250], mr: [2800, 4200] },
+      20: { e: 1100, car: [2000, 1700], hoist: [2550, 2450], mr: [3000, 4500] }
+    }
+  },
+  hospital: {
+    label: 'Hospital Stretcher Lift', door: 'Telescopic (Side Opening) Auto',
+    rows: {
+      10: { e: 900,  car: [1000, 2100], hoist: [1800, 2700], mr: [2600, 4200] },
+      13: { e: 1000, car: [1100, 2100], hoist: [1900, 2750], mr: [2700, 4300] },
+      16: { e: 1100, car: [1300, 2300], hoist: [2100, 2950], mr: [2900, 4500] },
+      20: { e: 1200, car: [1400, 2400], hoist: [2250, 3050], mr: [3000, 4700] },
+      26: { e: 1300, car: [1500, 2700], hoist: [2400, 3350], mr: [3200, 5000] }
+    }
+  }
+};
+const PIT_DEPTH = 1600;
+const OVERHEAD = 4800;
+
+const FINISHES = [
+  { key: 'gold', name: 'Titanium Gold Finish', desc: 'PVD titanium-coated stainless steel with a warm champagne lustre.',
+    bg: 'repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0 1px,transparent 1px 3px),linear-gradient(135deg,#8a6d1f,#d4af37 30%,#f3e5ab 50%,#c9a43a 70%,#7c6119)' },
+  { key: 'hairline', name: 'SS Hairline', desc: 'Satin brushed stainless steel — understated, durable and fingerprint-friendly.',
+    bg: 'repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 1px,transparent 1px 2px,rgba(0,0,0,.05) 2px 3px),linear-gradient(135deg,#6b7280,#d1d5db 40%,#9ca3af 60%,#6b7280)' },
+  { key: 'mirror', name: 'SS Mirror Finish', desc: 'Polished No. 8 mirror stainless for a bright, spacious ambience.', sheen: true,
+    bg: 'linear-gradient(115deg,#9ca3af 0%,#f9fafb 18%,#6b7280 34%,#e5e7eb 52%,#4b5563 70%,#f3f4f6 88%,#9ca3af 100%)' },
+  { key: 'wood', name: 'SS Wooden Finish', desc: 'Warm wood-grain panels framed by stainless steel trims.',
+    bg: 'linear-gradient(90deg,#c0c4ca 0 6%,transparent 6% 94%,#c0c4ca 94%),repeating-linear-gradient(92deg,#5b3a1f 0 3px,#6e4626 3px 7px,#4c301a 7px 9px,#7a5030 9px 14px)' },
+  { key: 'glass', name: 'Glass Capsule', desc: 'Panoramic laminated glass for 360° architectural views.', glass: true,
+    bg: 'linear-gradient(160deg,rgba(186,230,253,.18),rgba(56,189,248,.06) 50%,rgba(255,255,255,.12))' },
+  { key: 'ms', name: 'MS Powder Coated', desc: 'Economical mild steel with durable Wegner powder-coated finish.',
+    bg: 'radial-gradient(rgba(255,255,255,.04) 1px,transparent 1px) 0 0/4px 4px,linear-gradient(135deg,#d6d3c9,#bfbab0)' }
+];
+
+/** Cabin floor finishes for the visualizer. */
+const FLOORS = [
+  { key: 'marble', name: 'Statuario Marble', swatch: 'linear-gradient(135deg,#fff,#e7e5e4)',
+    bg: 'linear-gradient(118deg,transparent 46%,rgba(120,113,108,.5) 46.6%,transparent 48%),linear-gradient(62deg,transparent 30%,rgba(140,130,120,.38) 30.5%,transparent 31.6%),linear-gradient(160deg,transparent 64%,rgba(150,140,130,.32) 64.4%,transparent 65.4%),linear-gradient(90deg,rgba(0,0,0,.12) 0 .5%,transparent .5% 100%) 0 0/33.4% 100%,radial-gradient(ellipse at 40% 30%,#ffffff,#ece9e4 60%,#d6d3cd)' },
+  { key: 'granite', name: 'Black Galaxy Granite', swatch: 'radial-gradient(circle,#D4AF37 0 1px,transparent 1.5px) 0 0/5px 5px,#0c0a09',
+    bg: 'radial-gradient(circle,rgba(212,175,55,.85) 0 .7px,transparent 1.1px) 0 0/13px 11px,radial-gradient(circle,rgba(255,255,255,.6) 0 .5px,transparent .9px) 4px 3px/6px 8px,radial-gradient(circle,rgba(148,163,184,.45) 0 .8px,transparent 1.3px) 2px 5px/11px 9px,linear-gradient(90deg,rgba(255,255,255,.08) 0 .5%,transparent .5% 100%) 0 0/33.4% 100%,linear-gradient(180deg,#292524,#0c0a09)' }
+];
+
+/* =========================================================================
+   Utilities — sanitisation & helpers
+   ========================================================================= */
+const U = {
+  $: (s, r = document) => r.querySelector(s),
+  $$: (s, r = document) => Array.from(r.querySelectorAll(s)),
+
+  /** Escape text for safe HTML insertion (XSS prevention). */
+  esc(v) {
+    return String(v == null ? '' : v)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;').replace(/`/g, '&#96;');
+  },
+  /** Clean user/sheet text: strip tags & control chars, collapse spaces, cap length. */
+  clean(v, max = 200) {
+    return String(v == null ? '' : v)
+      .replace(/<[^>]*>/g, '')
+      .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, '')
+      .replace(/[ \t]+/g, ' ')
+      .trim()
+      .slice(0, max);
+  },
+  /** Only allow http(s) URLs (blocks javascript:, data: etc.). */
+  safeUrl(v) {
+    const s = String(v || '').trim();
+    if (!s) return '';
+    try {
+      const u = new URL(s, location.href);
+      return (u.protocol === 'https:' || u.protocol === 'http:') ? u.href : '';
+    } catch (e) { return ''; }
+  },
+  digits: v => String(v || '').replace(/\D/g, ''),
+  initials(name) {
+    return U.clean(name, 60).split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join('') || 'S';
+  },
+  store: {
+    get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage unavailable */ } }
+  },
+  icons() { if (window.lucide && lucide.createIcons) { try { lucide.createIcons(); } catch (e) {} } },
+  toast(msg, ms = 3800) {
+    const t = U.$('#toast');
+    U.$('#toastMsg').textContent = msg;
+    t.classList.add('show');
+    clearTimeout(U._tt);
+    U._tt = setTimeout(() => t.classList.remove('show'), ms);
+  },
+  waLink(text) {
+    return 'https://wa.me/' + U.digits(App.config.whatsappNumber) + (text ? '?text=' + encodeURIComponent(text) : '');
+  },
+  openWhatsApp(text) {
+    // Anchor click inside the user's click handler: opens a new tab without popup
+    // blocking, and noopener keeps the site isolated from the opened page.
+    const a = document.createElement('a');
+    a.href = U.waLink(text); a.target = '_blank'; a.rel = 'noopener noreferrer';
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+};
+
+/* =========================================================================
+   App state & remote config (Google Sheets)
+   ========================================================================= */
+const App = {
+  config: { ...DEFAULT_CONFIG },
+  branches: DEFAULT_BRANCHES.slice(),
+  stars: DEFAULT_STARS.slice(),
+
+  /** Keys the Sheet is allowed to override, with their validators. */
+  SETTING_RULES: {
+    companyName: v => U.clean(v, 80),
+    whatsappNumber: v => { const d = U.digits(v); return d.length >= 8 && d.length <= 15 ? d : null; },
+    displayPhone: v => U.clean(v, 30),
+    callNumber: v => { const s = String(v || '').replace(/[^\d+]/g, ''); return s.length >= 8 ? s : null; },
+    email: v => /^[^\s@<>"']{1,64}@[^\s@<>"']{1,190}\.[a-z]{2,}$/i.test(String(v).trim()) ? String(v).trim() : '',
+    brochureUrl: v => U.safeUrl(v),
+    headOfficeAddress: v => U.clean(v, 250),
+    mapsUrl: v => U.safeUrl(v),
+    quarterLabel: v => U.clean(v, 40),
+    enquiryCooldownSec: v => { const n = parseInt(v, 10); return n >= 10 && n <= 600 ? n : null; },
+    showClients: v => /^(true|yes|1|on)$/i.test(String(v).trim())
+  },
+
+  applySettings(obj) {
+    if (!obj || typeof obj !== 'object') return;
+    Object.keys(this.SETTING_RULES).forEach(k => {
+      if (obj[k] === undefined || obj[k] === null || obj[k] === '') return;
+      const v = this.SETTING_RULES[k](obj[k]);
+      if (v !== null && v !== undefined) this.config[k] = v;
+    });
+  },
+  applyBranches(list) {
+    if (!Array.isArray(list)) return;
+    const clean = list.map(b => ({
+      name: U.clean(b.name, 80), type: U.clean(b.type, 40), address: U.clean(b.address, 250),
+      city: U.clean(b.city, 60), phone: U.clean(b.phone, 30), email: U.clean(b.email, 120), mapUrl: U.safeUrl(b.mapUrl)
+    })).filter(b => b.name && b.address);
+    if (clean.length) this.branches = clean.slice(0, 24);
+  },
+  applyStars(list) {
+    if (!Array.isArray(list)) return;
+    const clean = list.map(s => ({
+      name: U.clean(s.name, 60), role: U.clean(s.role, 80), achievement: U.clean(s.achievement, 160),
+      badge: U.clean(s.badge, 40), photo: U.safeUrl(s.photo).startsWith('https:') ? U.safeUrl(s.photo) : '', quarter: U.clean(s.quarter, 40)
+    })).filter(s => s.name);
+    if (clean.length) this.stars = clean.slice(0, 20);
+  },
+  applyAll(data) {
+    if (!data || data.ok !== true) return;
+    this.applySettings(data.settings);
+    this.applyBranches(data.branches);
+    this.applyStars(data.stars);
+  },
+
+  /** Fetch public, read-only data from Apps Script. Falls back silently. */
+  async loadRemote() {
+    if (!API_URL) return false;
+    const ctrl = ('AbortController' in window) ? new AbortController() : null;
+    const timer = setTimeout(() => ctrl && ctrl.abort(), 9000);
+    try {
+      const res = await fetch(API_URL + '?action=public&v=' + Date.now(), { method: 'GET', signal: ctrl ? ctrl.signal : undefined, redirect: 'follow' });
+      const data = await res.json();
+      if (data && data.ok) {
+        U.store.set('sanion_cache', { t: Date.now(), data });
+        this.applyAll(data);
+        return true;
+      }
+    } catch (e) { console.info('[SANION] Using offline defaults:', e.message); }
+    finally { clearTimeout(timer); }
+    return false;
+  },
+  /** Use last successful sheet response (≤ 24 h old) for an instant first paint. */
+  loadCache() {
+    if (!API_URL) return;
+    const c = U.store.get('sanion_cache');
+    if (c && c.data && Date.now() - c.t < 864e5) this.applyAll(c.data);
+  },
+
+  /** Fire-and-forget log to Google Sheets (never blocks WhatsApp). */
+  logLead(payload) {
+    if (!API_URL) return;
+    try {
+      fetch(API_URL, {
+        method: 'POST', mode: 'no-cors', keepalive: true,
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' }, // avoids CORS preflight
+        body: JSON.stringify(payload)
+      }).catch(() => {});
+    } catch (e) {}
+  },
+  clientId() {
+    let id = U.store.get('sanion_cid');
+    if (!id) { id = Math.random().toString(36).slice(2) + Date.now().toString(36); U.store.set('sanion_cid', id); }
+    return id;
+  }
+};
+
+/* =========================================================================
+   Bind dynamic config into the page (phone numbers, links, address)
+   ========================================================================= */
+const Bindings = {
+  render() {
+    const c = App.config;
+    U.$$('[data-bind]').forEach(el => { const k = el.getAttribute('data-bind'); if (c[k]) el.textContent = c[k]; });
+    const tel = 'tel:' + (c.callNumber || '+' + U.digits(c.whatsappNumber));
+    U.$('#callLink').href = tel; U.$('#footPhone').href = tel; U.$('#emCall').href = tel;
+    U.$('#waFloat').href = U.waLink('Hello SANION ELEVATORS, I would like to know more about your elevator solutions.');
+    U.$('#footAddress').textContent = c.headOfficeAddress;
+    const er = U.$('#footEmailRow');
+    if (c.email) { er.style.display = ''; const a = U.$('#footEmail'); a.textContent = c.email; a.href = 'mailto:' + c.email; } else er.style.display = 'none';
+    U.$$('[data-feature="clients"]').forEach(el => { el.style.display = c.showClients ? '' : 'none'; });
+    const qs = U.$('#starQuarter'); if (qs) qs.textContent = 'Celebrating field excellence · ' + c.quarterLabel;
+  }
+};
+
+/* =========================================================================
+   UI chrome: nav, mobile menu, reveal, counters
+   ========================================================================= */
+const UI = {
+  init() {
+    const nav = U.$('#nav');
+    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 30);
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+    const btn = U.$('#menuBtn'), menu = U.$('#mobileMenu');
+    const toggle = open => { menu.classList.toggle('closed', !open); btn.setAttribute('aria-expanded', String(open)); document.body.style.overflow = open ? 'hidden' : ''; };
+    btn.addEventListener('click', () => toggle(menu.classList.contains('closed')));
+    U.$$('a', menu).forEach(a => a.addEventListener('click', () => toggle(false)));
+
+    U.$('#year').textContent = new Date().getFullYear();
+
+    // Reveal + counters
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(entries => entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        en.target.classList.add('in');
+        U.$$('[data-count]', en.target).forEach(UI.count);
+        if (en.target.querySelector('#timerRing')) U.$('#timerRing').classList.add('go');
+        io.unobserve(en.target);
+      }), { threshold: 0.15 });
+      U.$$('.reveal').forEach(el => io.observe(el));
+    } else {
+      document.documentElement.classList.add('no-io');
+      U.$$('[data-count]').forEach(UI.count);
+    }
+  },
+  count(el) {
+    if (el.dataset.done) return; el.dataset.done = '1';
+    const end = parseFloat(el.dataset.count), dec = parseInt(el.dataset.decimals || '0', 10), dur = 1800, t0 = performance.now();
+    const step = now => {
+      const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = (end * e).toFixed(dec);
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+};
+
+/* =========================================================================
+   SANION brand emblem (royal corporate blue) — reusable inline SVG
+   ========================================================================= */
+const Brand = {
+  n: 0,
+  emblem(size) {
+    const id = 'be' + (++this.n), h = Math.round(size * 46 / 48);
+    return `<svg width="${size}" height="${h}" viewBox="0 0 48 46" aria-hidden="true" class="sanion-emblem">
+      <defs>
+        <linearGradient id="${id}a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BAE6FD"/><stop offset=".5" stop-color="#38BDF8"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient>
+        <linearGradient id="${id}b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#1E3A8A"/></linearGradient>
+      </defs>
+      <path fill="url(#${id}a)" d="M24 1L46 18L39.6 23L24 11L8.4 23L2 18Z"/>
+      <path fill="url(#${id}a)" opacity=".92" d="M24 14L39 25.6L33.3 30L24 22.8L14.7 30L9 25.6Z"/>
+      <path fill="url(#${id}b)" d="M24 26L33 33L28.3 36.6L24 33.3L19.7 36.6L15 33Z"/>
+      <path fill="url(#${id}b)" d="M24 36.5L28.6 41L24 45.5L19.4 41Z"/></svg>`;
+  },
+  init() { U.$$('[data-emblem]').forEach(el => { el.innerHTML = this.emblem(+el.dataset.emblem || 24); }); }
+};
+
+/* =========================================================================
+   HERO SCENE — procedural golden-hour metropolis (pure SVG, no images)
+   Layers: dusk sky → stars → sunburst rays → sun-arc band → sun → clouds
+           → far haze towers → mid towers → near towers → ground fade
+   ========================================================================= */
+const Scene = {
+  W: 1600, H: 1000, SX: 800, SY: 540,
+  rng(seed) { let s = seed >>> 0; return () => { s = (s + 0x6D2B79F5) >>> 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; },
+  build() {
+    const host = U.$('#heroScene'); if (!host) return;
+    try { host.insertAdjacentHTML('afterbegin', this.svg()); } catch (e) { console.info('[SANION] Scene fallback:', e.message); }
+  },
+  svg() {
+    const r = this.rng(2026), R = (a, b) => a + r() * (b - a), f1 = n => Math.round(n * 10) / 10;
+    const { W, H, SX, SY } = this;
+
+    // ---- Stars (upper dusk sky) ----
+    let stars = '';
+    for (let i = 0; i < 90; i++) {
+      const tw = r() < .45;
+      stars += `<circle cx="${f1(R(0, W))}" cy="${f1(R(0, 330))}" r="${f1(R(.5, 1.4))}" fill="#fff" opacity="${f1(R(.25, .9))}"${tw ? ` class="sc-tw" style="--t:${f1(R(2, 6))}s;--dl:${f1(R(0, 5))}s"` : ''}/>`;
+    }
+    // ---- Sunburst rays ----
+    let rays = '';
+    for (let i = 0; i < 44; i++) {
+      const a = (i / 44) * Math.PI * 2 + R(-.03, .03), w = R(.012, .03), L = R(760, 1150);
+      rays += `<path d="M${SX} ${SY}L${f1(SX + Math.cos(a - w) * L)} ${f1(SY + Math.sin(a - w) * L)}L${f1(SX + Math.cos(a + w) * L)} ${f1(SY + Math.sin(a + w) * L)}Z"/>`;
+    }
+    // ---- Clouds (lit undersides) ----
+    const cloud = (cx, cy, s, d) => {
+      let e = '';
+      for (let i = 0; i < 7; i++) e += `<ellipse cx="${f1(cx + R(-160, 160) * s)}" cy="${f1(cy + R(-14, 14) * s)}" rx="${f1(R(70, 150) * s)}" ry="${f1(R(10, 24) * s)}"/>`;
+      return `<g class="sc-cloud" style="--d:${d}s" fill="url(#gCloud)" filter="url(#fBlur)" opacity="${f1(R(.55, .9))}">${e}</g>`;
+    };
+    const clouds = cloud(260, 210, 1.1, 110) + cloud(1340, 170, 1.2, 130) + cloud(560, 340, .8, 90) + cloud(1120, 380, .9, 100) + cloud(150, 420, .7, 120) + cloud(1480, 450, .75, 95);
+
+    // ---- Skyline layers ----
+    const twinkles = [], beacons = [];
+    const WIN = { far: ['#FCD34D'], mid: ['#FCD34D', '#FDE68A', '#FFF7ED', '#FBBF24', '#BAE6FD'], near: ['#FDE68A', '#FCD34D', '#FFF7ED', '#BAE6FD', '#FBBF24'] };
+    const layer = (name, cfg) => {
+      let shapes = '', sheen = '', rims = '';
+      const win = {};
+      WIN[name].forEach(c => win[c] = '');
+      let x = cfg.x0 || -30;
+      while (x < W + 30) {
+        const w = R(cfg.wMin, cfg.wMax);
+        const cx = x + w / 2, dist = Math.min(1, Math.abs(cx - SX) / SX);
+        let h = cfg.hMin + (cfg.hMax - cfg.hMin) * Math.pow(dist, cfg.curve) * R(.72, 1.08) + R(-20, 20);
+        if (cfg.towers && (cx < 300 || cx > W - 300) && r() < .55) h = R(cfg.towerMin, cfg.towerMax);
+        const top = H - h, type = ['flat', 'step', 'spire', 'slant', 'crown', 'flat', 'step'][Math.floor(r() * 7)];
+        const bodies = [];
+        // Building silhouette
+        if (type === 'step') {
+          const t1 = top + h * .16, t2 = top + h * .07;
+          shapes += `M${f1(x)} ${H}V${f1(t1)}H${f1(x + w * .1)}V${f1(t2)}H${f1(x + w * .22)}V${f1(top)}H${f1(x + w * .78)}V${f1(t2)}H${f1(x + w * .9)}V${f1(t1)}H${f1(x + w)}V${H}Z`;
+          bodies.push([x + w * .22, x + w * .78, top + 6], [x, x + w, t1 + 6]);
+        } else if (type === 'slant') {
+          const lft = cx < SX, s = R(20, 60);
+          shapes += `M${f1(x)} ${H}V${f1(lft ? top + s : top)}L${f1(x + w)} ${f1(lft ? top : top + s)}V${H}Z`;
+          bodies.push([x, x + w, top + s + 6]);
+        } else if (type === 'spire') {
+          const sp = R(40, 110);
+          shapes += `M${f1(x)} ${H}V${f1(top)}H${f1(x + w * .35)}L${f1(cx)} ${f1(top - sp)}L${f1(x + w * .65)} ${f1(top)}H${f1(x + w)}V${H}Z`;
+          shapes += `M${f1(cx - .8)} ${f1(top - sp)}V${f1(top - sp - 26)}H${f1(cx + .8)}V${f1(top - sp)}Z`;
+          bodies.push([x, x + w, top + 6]);
+          if (name !== 'far') beacons.push([cx, top - sp - 27]);
+        } else {
+          shapes += `M${f1(x)} ${H}V${f1(top)}H${f1(x + w)}V${H}Z`;
+          bodies.push([x, x + w, top + (type === 'crown' ? 14 : 6)]);
+          if (type === 'crown') rims += `<rect x="${f1(x + 3)}" y="${f1(top + 3)}" width="${f1(w - 6)}" height="3" fill="#FDE68A" opacity=".8"/>`;
+          if (h > 420 && r() < .5 && name !== 'far') { shapes += `M${f1(cx - 1)} ${f1(top)}V${f1(top - 34)}H${f1(cx + 1)}V${f1(top)}Z`; beacons.push([cx, top - 35]); }
+        }
+        // Sunlit glass edge (faces the sun) + rooftop rim light
+        if (name !== 'far') {
+          sheen += `<rect x="${f1(x)}" y="${f1(top)}" width="${f1(w)}" height="${f1(h)}" fill="url(#${cx < SX ? 'gLitR' : 'gLitL'})" opacity="${f1(cfg.sheen)}"/>`;
+          rims += `<rect x="${f1(x)}" y="${f1(top)}" width="${f1(w)}" height="1.6" fill="#FBBF24" opacity=".55"/>`;
+        }
+        // Windows
+        bodies.forEach(([x0, x1, y0]) => {
+          const cols = Math.max(1, Math.floor((x1 - x0 - 6) / cfg.sx)), rows = Math.floor((H - y0 - 10) / cfg.sy);
+          const ox = x0 + (x1 - x0 - cols * cfg.sx) / 2 + (cfg.sx - cfg.ww) / 2;
+          for (let j = 0; j < rows; j++) {
+            const band = r() < cfg.band, p = band ? .82 : cfg.p, wy = y0 + j * cfg.sy;
+            for (let i = 0; i < cols; i++) {
+              if (r() > p) continue;
+              const c = WIN[name][Math.floor(r() * WIN[name].length)], wx = ox + i * cfg.sx;
+              win[c] += `M${f1(wx)} ${f1(wy)}h${cfg.ww}v${cfg.wh}h-${cfg.ww}z`;
+              if (name !== 'far' && r() < .012 && twinkles.length < 70) twinkles.push([wx, wy, cfg.ww, cfg.wh]);
+            }
+          }
+        });
+        x += w + R(cfg.gapMin, cfg.gapMax);
+      }
+      const winSvg = Object.entries(win).filter(([, d]) => d).map(([c, d]) => `<path d="${d}" fill="${c}" opacity="${cfg.wo}"/>`).join('');
+      return `<g><path d="${shapes}" fill="url(#g${name})"/>${sheen}${rims}<g shape-rendering="crispEdges">${winSvg}</g></g>`;
+    };
+
+    const far = layer('far', { wMin: 40, wMax: 90, hMin: 330, hMax: 500, curve: .6, gapMin: -8, gapMax: 6, sx: 7, sy: 10, ww: 2, wh: 3, p: .12, band: .05, wo: .55, sheen: 0 });
+    const mid = layer('mid', { wMin: 55, wMax: 120, hMin: 250, hMax: 600, curve: .9, gapMin: -4, gapMax: 18, sx: 9, sy: 12, ww: 3.5, wh: 5, p: .26, band: .18, wo: .9, sheen: .5 });
+    const near = layer('near', { x0: -60, wMin: 90, wMax: 190, hMin: 120, hMax: 380, curve: 1.6, gapMin: 6, gapMax: 60, towers: true, towerMin: 620, towerMax: 900, sx: 12, sy: 15, ww: 5, wh: 7, p: .3, band: .2, wo: .95, sheen: .42 });
+
+    const tw = twinkles.map(([x, y, w, h]) => `<rect x="${f1(x)}" y="${f1(y)}" width="${w}" height="${h}" fill="#FFFBEB" class="sc-tw" style="--t:${f1(R(1.6, 4.5))}s;--dl:${f1(R(0, 4))}s"/>`).join('');
+    const bc = beacons.slice(0, 14).map(([x, y]) => `<g class="sc-beacon" style="--dl:${f1(R(0, 2))}s"><circle cx="${f1(x)}" cy="${f1(y)}" r="7" fill="#ef4444" opacity=".3"/><circle cx="${f1(x)}" cy="${f1(y)}" r="2.2" fill="#fca5a5"/></g>`).join('');
+
+    return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="${H}" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#060914"/><stop offset=".16" stop-color="#0B1120"/><stop offset=".36" stop-color="#1E1B4B"/>
+    <stop offset=".46" stop-color="#4A1D4F"/><stop offset=".53" stop-color="#9A3412"/><stop offset=".58" stop-color="#B45309"/>
+    <stop offset=".63" stop-color="#F59E0B"/><stop offset=".7" stop-color="#FCD34D"/><stop offset="1" stop-color="#F59E0B"/>
+  </linearGradient>
+  <radialGradient id="gSun" cx="${SX}" cy="${SY}" r="130" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#FFFBEB"/><stop offset=".45" stop-color="#FEF3C7"/><stop offset=".8" stop-color="#FCD34D"/><stop offset="1" stop-color="#F59E0B"/>
+  </radialGradient>
+  <radialGradient id="gGlow" cx="${SX}" cy="${SY}" r="520" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#FDE68A" stop-opacity=".85"/><stop offset=".25" stop-color="#F59E0B" stop-opacity=".45"/><stop offset=".6" stop-color="#B45309" stop-opacity=".15"/><stop offset="1" stop-color="#B45309" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="gRay" cx="${SX}" cy="${SY}" r="1100" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#FDE68A" stop-opacity=".5"/><stop offset=".55" stop-color="#F59E0B" stop-opacity=".08"/><stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="gCloud" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#312E81" stop-opacity=".75"/><stop offset=".55" stop-color="#7C2D12" stop-opacity=".7"/><stop offset="1" stop-color="#FB923C" stop-opacity=".85"/>
+  </linearGradient>
+  <linearGradient id="gHaze" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#F59E0B" stop-opacity="0"/><stop offset=".5" stop-color="#F59E0B" stop-opacity=".28"/><stop offset="1" stop-color="#7C2D12" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="gfar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6B2D4F"/><stop offset="1" stop-color="#2A1636"/></linearGradient>
+  <linearGradient id="gmid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B1D47"/><stop offset=".6" stop-color="#15112B"/><stop offset="1" stop-color="#0B0A1C"/></linearGradient>
+  <linearGradient id="gnear" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121730"/><stop offset="1" stop-color="#05070F"/></linearGradient>
+  <linearGradient id="gLitR" x1="0" y1="0" x2="1" y2="0"><stop offset=".55" stop-color="#FBBF24" stop-opacity="0"/><stop offset="1" stop-color="#FBBF24" stop-opacity=".7"/></linearGradient>
+  <linearGradient id="gLitL" x1="1" y1="0" x2="0" y2="0"><stop offset=".55" stop-color="#FBBF24" stop-opacity="0"/><stop offset="1" stop-color="#FBBF24" stop-opacity=".7"/></linearGradient>
+  <linearGradient id="gGround" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050811" stop-opacity="0"/><stop offset="1" stop-color="#050811"/></linearGradient>
+  <filter id="fBlur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="${W}" height="${H}" fill="url(#gSky)"/>
+${stars}
+<g class="sc-rays" fill="url(#gRay)" opacity=".55">${rays}</g>
+<circle class="sc-glow" cx="${SX}" cy="${SY}" r="520" fill="url(#gGlow)"/>
+<g fill="none" stroke="#FDE68A">
+  <circle cx="${SX}" cy="${SY}" r="330" stroke-width="44" stroke="#FBBF24" opacity=".07"/>
+  <circle cx="${SX}" cy="${SY}" r="200" stroke-width="1.6" opacity=".42"/>
+  <circle cx="${SX}" cy="${SY}" r="265" stroke-width="1.2" opacity=".28"/>
+  <circle cx="${SX}" cy="${SY}" r="350" stroke-width="1" opacity=".18"/>
+  <circle cx="${SX}" cy="${SY}" r="450" stroke-width="1" opacity=".1"/>
+</g>
+<circle cx="${SX}" cy="${SY}" r="130" fill="url(#gSun)"/>
+${clouds}
+${far}
+<rect x="0" y="520" width="${W}" height="260" fill="url(#gHaze)"/>
+${mid}
+${near}
+${tw}
+${bc}
+<rect x="0" y="${H - 220}" width="${W}" height="220" fill="url(#gGround)"/>
+</svg>`;
+  }
+};
+
+/* =========================================================================
+   LIVE ELEVATOR — jerk-limited S-curve motion, counterweight, ropes, sheaves
+   -------------------------------------------------------------------------
+   Simulated in "floors" (1 floor ≈ 3.5 m). Max 8 m/s, accel & jerk limited,
+   with a slow levelling crawl into the landing. TIME_SCALE compresses the
+   real ride time so a G→40 trip plays in ~6 s while the readout shows
+   realistic speeds.
+   ========================================================================= */
+const Elevator = {
+  TOP: 40,
+  LABELS: [0, 5, 12, 24, 40],       // labelled landings on the shaft scale
+  DEMO: [5, 12, 24, 40, 0],          // idle demo route G → 05 → 12 → 24 → 40 → G
+  MT: 44, PIT: 10, ROPE_Y: 23,       // machine-room height, pit height, rope origin (px)
+  FLOOR_M: 3.5, ACC: 1.0, JERK: 2.4, TIME_SCALE: 3.2,
+  pos: 0, vel: 0, acc: 0, ang: 0, queue: [], busy: false, demoIdx: 0, lastUser: 0,
+
+  get VMAX() { return 8 / this.FLOOR_M; },   // floors per second at 8 m/s
+
+  init() {
+    this.shaft = U.$('#shaft'); this.car = U.$('#car'); this.cw = U.$('#cw');
+    this.rope = U.$('#rope'); this.cwRope = U.$('#cwRope');
+    this.sCar = U.$('#sheaveCar'); this.sCw = U.$('#sheaveCw');
+    this.disp = U.$('#floorDisplay'); this.status = U.$('#statusText'); this.speed = U.$('#speedTxt');
+    this.up = U.$('#arrUp'); this.down = U.$('#arrDown');
+    U.$('#floorScale').innerHTML = this.LABELS.map(f => `<div class="floor-mark" data-f="${f}">${this.label(f)}</div>`).join('');
+    U.$('#landings').innerHTML = this.LABELS.map(f => `<div class="landing" data-f="${f}"></div>`).join('');
+    this.layout(); this.place(0);
+    U.$$('#callBtns .call-btn').forEach(b => b.addEventListener('click', () => {
+      this.lastUser = Date.now();
+      this.call(parseInt(b.dataset.floor, 10));
+    }));
+    let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { this.layout(); this.place(this.pos); }, 120); });
+    setInterval(() => this.demoTick(), 4200);
+  },
+  label(f) { return f === 0 ? 'G' : String(f).padStart(2, '0'); },
+
+  /** Cache geometry and position the floor scale + landing sills. */
+  layout() {
+    this.H = this.shaft.clientHeight; this.ch = this.car.offsetHeight; this.cwH = this.cw.offsetHeight;
+    this.tr = this.H - this.MT - this.ch - this.PIT;
+    this.cwTr = this.H - this.MT - this.cwH - this.PIT;
+    U.$$('#floorScale .floor-mark').forEach(m => { m.style.top = (this.carTop(+m.dataset.f) + this.ch / 2) + 'px'; });
+    U.$$('#landings .landing').forEach(l => { l.style.top = (this.carTop(+l.dataset.f) + this.ch - 8) + 'px'; });
+  },
+  carTop(f) { return this.MT + (1 - f / this.TOP) * this.tr; },
+
+  place(f) {
+    this.pos = f;
+    const ct = this.carTop(f), cwt = this.MT + (f / this.TOP) * this.cwTr;   // counterweight moves opposite
+    this.car.style.transform = `translate3d(0,${ct.toFixed(2)}px,0)`;
+    this.cw.style.transform = `translate3d(0,${cwt.toFixed(2)}px,0)`;
+    this.rope.style.height = Math.max(0, ct - this.ROPE_Y + 2) + 'px';
+    this.cwRope.style.height = Math.max(0, cwt - this.ROPE_Y) + 'px';
+    // Rope strands travel with the car / counterweight
+    this.rope.style.backgroundPosition = `0 ${ct.toFixed(1)}px`;
+    this.cwRope.style.backgroundPosition = `0 ${cwt.toFixed(1)}px`;
+    this.sCar.style.transform = `rotate(${this.ang.toFixed(1)}deg)`;
+    this.sCw.style.transform = `rotate(${(-this.ang).toFixed(1)}deg)`;
+    this.disp.textContent = this.label(Math.round(f));
+    U.$$('#floorScale .floor-mark').forEach(m => m.classList.toggle('active', Math.abs(+m.dataset.f - f) < 0.5));
+    U.$$('#landings .landing').forEach(m => m.classList.toggle('active', Math.abs(+m.dataset.f - f) < 0.02));
+  },
+  call(f) {
+    const btn = U.$(`#callBtns [data-floor="${f}"]`);
+    if (!this.busy && Math.abs(this.pos - f) < 0.01) { this.doorCycle(); return; }
+    if (!this.queue.includes(f)) { this.queue.push(f); if (btn) btn.classList.add('lit'); }
+    this.next();
+  },
+  wait: ms => new Promise(r => setTimeout(r, ms)),
+  async next() {
+    if (this.busy || !this.queue.length) return;
+    this.busy = true;
+    const target = this.queue.shift();
+    this.status.textContent = 'DOORS CLOSING';
+    this.car.classList.remove('open');
+    await this.wait(1100);
+    await this.move(target);
+    this.status.textContent = 'DOORS OPENING';
+    this.car.classList.add('open');
+    const btn = U.$(`#callBtns [data-floor="${target}"]`); if (btn) btn.classList.remove('lit');
+    await this.wait(1100);
+    this.status.textContent = 'DOORS OPEN';
+    await this.wait(1200);
+    this.busy = false;
+    this.next();
+  },
+  /** Jerk-limited S-curve profile with levelling crawl. */
+  move(target) {
+    return new Promise(resolve => {
+      const dir = Math.sign(target - this.pos);
+      if (!dir) return resolve();
+      this.vel = 0; this.acc = 0;
+      // Re-query: Lucide swaps the <i> placeholders for <svg> after init
+      this.up = U.$('#arrUp'); this.down = U.$('#arrDown');
+      this.up.classList.toggle('on', dir > 0); this.up.classList.toggle('off', dir <= 0);
+      this.down.classList.toggle('on', dir < 0); this.down.classList.toggle('off', dir >= 0);
+      this.shaft.classList.add('moving');
+      let last = performance.now();
+      const step = now => {
+        const dt = Math.min(0.05, (now - last) / 1000) * this.TIME_SCALE; last = now;
+        const rem = (target - this.pos) * dir;
+        if (rem <= 0.002) return finish();
+        // Velocity we may have and still stop (with margin) — then jerk-limit the acceleration toward it
+        let vT = Math.min(this.VMAX, Math.sqrt(2 * this.ACC * 0.45 * Math.max(0, rem - 0.1)));
+        if (rem < 0.12) vT = Math.max(Math.min(vT, 0.2), 0.04);           // levelling crawl
+        const accT = Math.max(-this.ACC, Math.min(this.ACC, (vT - this.vel) * 5));
+        const maxJ = this.JERK * dt;
+        this.acc += Math.max(-maxJ, Math.min(maxJ, accT - this.acc));
+        this.vel = Math.max(0.04, Math.min(this.VMAX, this.vel + this.acc * dt));
+        let np = this.pos + dir * this.vel * dt;
+        if ((target - np) * dir < 0) np = target;
+        this.ang += dir * this.vel * dt * 160;
+        this.place(np);
+        this.speed.textContent = (this.vel * this.FLOOR_M).toFixed(2);
+        this.status.textContent = rem < 0.35 ? 'LEVELLING' : (dir > 0 ? 'GOING UP' : 'GOING DOWN');
+        requestAnimationFrame(step);
+      };
+      const finish = () => {
+        this.vel = 0; this.acc = 0; this.place(target);
+        this.speed.textContent = '0.00';
+        this.up.classList.replace('on', 'off'); this.down.classList.replace('on', 'off');
+        this.shaft.classList.remove('moving');
+        resolve();
+      };
+      requestAnimationFrame(step);
+    });
+  },
+  async doorCycle() {
+    if (this.busy) return;
+    this.busy = true;
+    this.car.classList.remove('open'); this.status.textContent = 'DOORS CLOSING';
+    await this.wait(1100);
+    this.car.classList.add('open'); this.status.textContent = 'DOORS OPEN';
+    await this.wait(1100);
+    this.busy = false;
+  },
+  demoTick() {
+    if (document.hidden || this.busy || this.queue.length || Date.now() - this.lastUser < 9000) return;
+    this.call(this.DEMO[this.demoIdx++ % this.DEMO.length]);
+  }
+};
+
+/* =========================================================================
+   Clients marquee
+   ========================================================================= */
+const Clients = {
+  chip([name, sub], intl) {
+    const mono = name.replace(/[^A-Z&]/g, '').slice(0, 3) || name.slice(0, 2);
+    return `<div class="client-chip"><span class="client-mono ${intl ? 'intl' : ''}">${U.esc(mono)}</span><div>${U.esc(name)}<small>${U.esc(sub)}</small></div></div>`;
+  },
+  init() {
+    // Track duplicated once so the -50% keyframe loops seamlessly
+    const a = CLIENTS_INDIA.map(c => this.chip(c, false)).join('');
+    const b = CLIENTS_INTL.concat(CLIENTS_INTL).map(c => this.chip(c, true)).join('');
+    U.$('#marqueeIndia').innerHTML = a + a;
+    U.$('#marqueeIntl').innerHTML = b + b;
+    // Hide the duplicated half from screen readers
+    U.$$('.marquee-track').forEach(track => {
+      const kids = Array.from(track.children);
+      kids.forEach((el, i) => { if (i >= kids.length / 2) el.setAttribute('aria-hidden', 'true'); });
+    });
+  }
+};
+
+/* =========================================================================
+   Solutions (filterable)
+   ========================================================================= */
+const Solutions = {
+  init() {
+    U.$('#solGrid').innerHTML = SOLUTIONS.map((s, i) => `
+      <article class="solution-card glass glass-hover p-7 flex flex-col" data-cats="${s.cats.join(' ')}">
+        <div class="flex items-center justify-between">
+          <span class="w-14 h-14 rounded-2xl flex items-center justify-center border border-gold/40 bg-gold/5 text-gold"><i data-lucide="${U.esc(s.icon)}" class="w-7 h-7"></i></span>
+          <span class="font-mono text-xs text-slate-600">0${i + 1}</span>
+        </div>
+        <h3 class="font-ui font-bold text-xl text-white mt-6">${U.esc(s.title)}</h3>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed flex-1">${U.esc(s.desc)}</p>
+        <div class="flex flex-wrap gap-2 mt-6">${s.specs.map(x => `<span class="spec-pill">${U.esc(x)}</span>`).join('')}</div>
+        <button class="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-gold-light hover:gap-3 transition-all" data-enquire="${U.esc(s.title)}">Enquire about this lift <i data-lucide="arrow-right" class="w-4 h-4"></i></button>
+      </article>`).join('');
+
+    U.$$('#solFilters .chip').forEach(chip => chip.addEventListener('click', () => {
+      U.$$('#solFilters .chip').forEach(c => { c.classList.remove('active'); c.setAttribute('aria-selected', 'false'); });
+      chip.classList.add('active'); chip.setAttribute('aria-selected', 'true');
+      const f = chip.dataset.filter;
+      U.$$('.solution-card').forEach(card => card.classList.toggle('hide', f !== 'all' && !card.dataset.cats.split(' ').includes(f)));
+    }));
+
+    // "Enquire" → prefill quote form
+    const map = {
+      'Traction Passenger Elevators': 'Traction Passenger Elevator', 'Hospital & Stretcher Elevators': 'Hospital & Stretcher Elevator',
+      'MRL Gearless Elevators': 'MRL Gearless Elevator', 'Panoramic Glass Capsule Elevators': 'Panoramic Glass Capsule Elevator',
+      'Hydraulic & Home Elevators': 'Hydraulic / Home Elevator', 'Heavy-Duty Goods & Industrial Lifts': 'Heavy-Duty Goods / Industrial Lift'
+    };
+    U.$('#solGrid').addEventListener('click', e => {
+      const b = e.target.closest('[data-enquire]'); if (!b) return;
+      const sel = U.$('#qType'), val = map[b.getAttribute('data-enquire')];
+      if (val) sel.value = val;
+      U.$('#quote').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => U.$('#qName').focus({ preventScroll: true }), 700);
+    });
+  }
+};
+
+/* =========================================================================
+   Civil & shaft dimension calculator
+   ========================================================================= */
+const Calculator = {
+  kg: p => p * 68,
+  init() {
+    this.type = U.$('#calcType'); this.cap = U.$('#calcCap');
+    this.type.addEventListener('change', () => { this.fillCaps(); this.update(); });
+    this.cap.addEventListener('change', () => this.update());
+    U.$('#shareSpecs').addEventListener('click', () => U.openWhatsApp(this.specText()));
+    U.$('#copySpecs').addEventListener('click', () => {
+      const t = this.specText();
+      (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(
+        () => U.toast('Specification copied to clipboard'),
+        () => U.toast('Copy not available — use Share on WhatsApp'));
+    });
+    this.fillCaps(); this.update();
+  },
+  fillCaps() {
+    const keep = this.cap.value;
+    const rows = DIMENSIONS[this.type.value].rows;
+    this.cap.innerHTML = Object.keys(rows).map(p => {
+      const extra = (+p === 26) ? ' - Hospital' : '';
+      return `<option value="${p}">${p} (${this.kg(+p)} kg${extra})</option>`;
+    }).join('');
+    if (rows[keep]) this.cap.value = keep;
+    else if (this.type.value === 'hospital') this.cap.value = '13';
+  },
+  current() {
+    const cat = DIMENSIONS[this.type.value], p = +this.cap.value, r = cat.rows[p];
+    return { cat, p, r };
+  },
+  setVal(id, html) { const el = U.$(id); el.innerHTML = html; el.classList.remove('dim-flash'); void el.offsetWidth; el.classList.add('dim-flash'); },
+  update() {
+    const { cat, p, r } = this.current();
+    const u = '<span class="u">mm</span>';
+    this.setVal('#dEntrance', `${r.e}${u}`);
+    this.setVal('#dCar', `${r.car[0]} × ${r.car[1]}${u}`);
+    this.setVal('#dHoist', `${r.hoist[0]} × ${r.hoist[1]}${u}`);
+    this.setVal('#dMR', `${r.mr[0]} × ${r.mr[1]}${u}`);
+    this.setVal('#dPit', `${PIT_DEPTH}${u}`);
+    this.setVal('#dOH', `≤ ${OVERHEAD}${u}`);
+    U.$('#outLoad').textContent = `${p} persons / ${this.kg(p)} kg`;
+    U.$('#outDoor').textContent = cat.door;
+    this.drawPlan(r, cat);
+  },
+  drawPlan(r, cat) {
+    const svg = U.$('#planSvg'), W = 640, H = 340, pad = 50;
+    const [X, Y] = r.hoist, [A, B] = r.car;
+    const s = Math.min((W - pad * 2 - 140) / X, (H - pad * 2) / Y);
+    const hx = pad + 40, hy = (H - Y * s) / 2, hw = X * s, hh = Y * s;
+    const cw = A * s, chh = B * s, cx = hx + (hw - cw) / 2, cy = hy + 12;
+    const ew = r.e * s, ex = hx + (hw - ew) / 2;
+    const telescopic = cat.door.startsWith('Telescopic');
+    const doorY = hy + hh;
+    svg.innerHTML = `
+      <defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="rgba(148,163,184,.25)" stroke-width="2"/></pattern></defs>
+      <rect x="${hx - 14}" y="${hy - 14}" width="${hw + 28}" height="${hh + 28}" fill="url(#hatch)"/>
+      <rect x="${hx}" y="${hy}" width="${hw}" height="${hh}" fill="#050811" stroke="#38BDF8" stroke-width="1.5"/>
+      <rect x="${cx}" y="${cy}" width="${cw}" height="${chh}" fill="rgba(212,175,55,.08)" stroke="#D4AF37" stroke-width="1.5"/>
+      <line x1="${cx}" y1="${cy}" x2="${cx + cw}" y2="${cy + chh}" stroke="rgba(212,175,55,.25)"/><line x1="${cx + cw}" y1="${cy}" x2="${cx}" y2="${cy + chh}" stroke="rgba(212,175,55,.25)"/>
+      <rect x="${ex}" y="${doorY - 3}" width="${ew}" height="6" fill="#050811"/>
+      ${telescopic
+        ? `<rect x="${ex}" y="${doorY - 10}" width="${ew / 2}" height="4" fill="#94A3B8"/><rect x="${ex + ew / 4}" y="${doorY - 5}" width="${ew / 2}" height="4" fill="#CBD5E1"/>`
+        : `<rect x="${ex}" y="${doorY - 6}" width="${ew / 2 - 2}" height="4" fill="#CBD5E1"/><rect x="${ex + ew / 2 + 2}" y="${doorY - 6}" width="${ew / 2 - 2}" height="4" fill="#CBD5E1"/>`}
+      <g font-family="JetBrains Mono, monospace" font-size="11" fill="#94A3B8">
+        <line x1="${hx}" y1="${hy - 26}" x2="${hx + hw}" y2="${hy - 26}" stroke="#38BDF8" marker-start="" />
+        <text x="${hx + hw / 2}" y="${hy - 31}" text-anchor="middle" fill="#BAE6FD">X = ${X}</text>
+        <line x1="${hx - 26}" y1="${hy}" x2="${hx - 26}" y2="${hy + hh}" stroke="#38BDF8"/>
+        <text x="${hx - 32}" y="${hy + hh / 2}" text-anchor="middle" fill="#BAE6FD" transform="rotate(-90 ${hx - 32} ${hy + hh / 2})">Y = ${Y}</text>
+        <text x="${cx + cw / 2}" y="${cy + chh / 2 - 6}" text-anchor="middle" fill="#F3E5AB">CAR</text>
+        <text x="${cx + cw / 2}" y="${cy + chh / 2 + 10}" text-anchor="middle" fill="#F3E5AB">${A} × ${B}</text>
+        <text x="${hx + hw / 2}" y="${doorY + 22}" text-anchor="middle">ENTRANCE ${r.e}</text>
+      </g>
+      <g font-family="Inter, sans-serif" font-size="12" fill="#94A3B8">
+        <text x="${hx + hw + 40}" y="${hy + 20}" fill="#E2E8F0" font-weight="700">LEGEND</text>
+        <rect x="${hx + hw + 40}" y="${hy + 34}" width="14" height="10" fill="none" stroke="#38BDF8"/><text x="${hx + hw + 62}" y="${hy + 43}">Hoistway</text>
+        <rect x="${hx + hw + 40}" y="${hy + 54}" width="14" height="10" fill="rgba(212,175,55,.08)" stroke="#D4AF37"/><text x="${hx + hw + 62}" y="${hy + 63}">Car</text>
+        <rect x="${hx + hw + 40}" y="${hy + 74}" width="14" height="10" fill="url(#hatch)"/><text x="${hx + hw + 62}" y="${hy + 83}">RCC wall</text>
+        <text x="${hx + hw + 40}" y="${hy + 112}">Pit: ${PIT_DEPTH}</text>
+        <text x="${hx + hw + 40}" y="${hy + 130}">OH: ≤ ${OVERHEAD}</text>
+      </g>`;
+  },
+  specText() {
+    const { cat, p, r } = this.current();
+    return [
+      '*SANION ELEVATORS — Civil Specification*',
+      '',
+      `Category: ${cat.label}`,
+      `Capacity: ${p} Persons (${this.kg(p)} kg)`,
+      `Door: ${cat.door}`,
+      `Entrance Width: ${r.e} mm`,
+      `Car Size (A×B): ${r.car[0]} × ${r.car[1]} mm`,
+      `Hoistway (X×Y): ${r.hoist[0]} × ${r.hoist[1]} mm`,
+      `Machine Room (MA×MB): ${r.mr[0]} × ${r.mr[1]} mm`,
+      `Pit Depth: ${PIT_DEPTH} mm`,
+      `Overhead: ≤ ${OVERHEAD} mm`,
+      '',
+      'Please share a detailed quotation for this configuration.'
+    ].join('\n');
+  }
+};
+
+/* =========================================================================
+   Cabin finishes & COP/LOP visualizer
+   ========================================================================= */
+const Finishes = {
+  init() {
+    U.$('#finishList').innerHTML = FINISHES.map((f, i) => `
+      <button class="finish-opt ${i === 0 ? 'active' : ''}" data-key="${f.key}" role="radio" aria-checked="${i === 0}">
+        <span class="swatch" style="background:${f.bg}"></span>
+        <span><span class="block font-ui font-semibold text-sm text-white">${U.esc(f.name)}</span><span class="block text-[.7rem] text-slate-500 mt-0.5">Tap to preview</span></span>
+      </button>`).join('');
+    U.$('#finishList').addEventListener('click', e => {
+      const b = e.target.closest('.finish-opt'); if (!b) return;
+      U.$$('.finish-opt').forEach(x => { x.classList.remove('active'); x.setAttribute('aria-checked', 'false'); });
+      b.classList.add('active'); b.setAttribute('aria-checked', 'true');
+      this.apply(FINISHES.find(f => f.key === b.dataset.key));
+    });
+    this.apply(FINISHES[0]);
+    // Stone floor options
+    U.$('#floorOpts').innerHTML = FLOORS.map((f, i) => `<button class="floor-opt ${i === 0 ? 'active' : ''}" data-floor="${f.key}" role="radio" aria-checked="${i === 0}"><span style="background:${f.swatch}"></span>${U.esc(f.name)}</button>`).join('');
+    U.$('#floorOpts').addEventListener('click', e => {
+      const b = e.target.closest('.floor-opt'); if (!b) return;
+      U.$$('.floor-opt').forEach(x => { x.classList.remove('active'); x.setAttribute('aria-checked', 'false'); });
+      b.classList.add('active'); b.setAttribute('aria-checked', 'true');
+      this.floor(FLOORS.find(f => f.key === b.dataset.floor));
+    });
+    this.floor(FLOORS[0]);
+    // Subtle 3D tilt + moving reflections following the pointer
+    const stage = U.$('#cabinStage'), cab = U.$('#cabin');
+    if (window.matchMedia && matchMedia('(hover: hover)').matches) {
+      stage.addEventListener('mousemove', e => {
+        const r = stage.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        cab.style.transform = `rotateY(${((x - .5) * 9).toFixed(2)}deg) rotateX(${((.5 - y) * 6).toFixed(2)}deg)`;
+        cab.style.setProperty('--mx', (100 - x * 100).toFixed(1) + '%');
+      });
+      stage.addEventListener('mouseleave', () => { cab.style.transform = ''; cab.style.removeProperty('--mx'); });
+    }
+    this.initPanels();
+  },
+  floor(f) { U.$('#cFloor').style.background = f.bg; },
+  apply(f) {
+    ['#cBack', '#cLeft', '#cRight'].forEach(id => U.$(id).style.background = f.bg);
+    U.$('#cSheen').style.opacity = f.sheen ? '1' : (f.glass ? '.5' : '.3');
+    U.$('#cabin').classList.toggle('glass-mode', !!f.glass);
+    U.$('#finishName').textContent = f.name;
+    U.$('#finishDesc').textContent = f.desc;
+  },
+  initPanels() {
+    const keys = ['B', 'G', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10'];
+    U.$('#copKeys').innerHTML = keys.map(k => `<button class="cop-key" data-k="${k}" aria-label="Floor ${k}">${k}</button>`).join('');
+    const setFloor = (k, arrow) => {
+      U.$('#copFloor').textContent = k; U.$('#lopFloor').textContent = k;
+      U.$('#copArrow').textContent = arrow;
+    };
+    let cur = 1; // index into keys (G)
+    U.$('#copKeys').addEventListener('click', e => {
+      const b = e.target.closest('.cop-key'); if (!b) return;
+      b.classList.add('on');
+      const target = keys.indexOf(b.dataset.k);
+      clearInterval(this._ti);
+      this._ti = setInterval(() => {
+        if (cur === target) { clearInterval(this._ti); setFloor(keys[cur], '■'); b.classList.remove('on'); return; }
+        cur += Math.sign(target - cur); setFloor(keys[cur], target > cur ? '▲' : '▼');
+      }, 550);
+    });
+    U.$$('#lop .lop-btn').forEach(b => b.addEventListener('click', () => {
+      b.classList.add('on'); setTimeout(() => b.classList.remove('on'), 2200);
+    }));
+    U.$$('.panel-color').forEach(b => b.addEventListener('click', () => {
+      U.$$('.panel-color').forEach(x => { x.classList.remove('bg-gold', 'text-black'); x.classList.add('text-slate-300'); x.setAttribute('aria-pressed', 'false'); });
+      b.classList.add('bg-gold', 'text-black'); b.classList.remove('text-slate-300'); b.setAttribute('aria-pressed', 'true');
+      ['#cop', '#lop'].forEach(id => { const el = U.$(id); el.classList.remove('black', 'white'); el.classList.add(b.dataset.color); });
+      U.$('#copMini').style.background = b.dataset.color === 'white' ? 'linear-gradient(180deg,#fff,#d1d5db)' : '';
+    }));
+    U.$$('.disp-type').forEach(b => b.addEventListener('click', () => {
+      U.$$('.disp-type').forEach(x => { x.classList.remove('bg-cobalt', 'text-black'); x.classList.add('text-slate-300'); x.setAttribute('aria-pressed', 'false'); });
+      b.classList.add('bg-cobalt', 'text-black'); b.classList.remove('text-slate-300'); b.setAttribute('aria-pressed', 'true');
+      ['#copDisplay', '#lopDisplay'].forEach(id => { const el = U.$(id); el.classList.remove('dot', 'lcd'); el.classList.add(b.dataset.disp); });
+    }));
+  }
+};
+
+/* =========================================================================
+   Safety grid
+   ========================================================================= */
+const Safety = {
+  init() {
+    U.$('#safetyGrid').innerHTML = SAFETY.map(([icon, t, d]) => `
+      <div class="glass glass-hover p-6 reveal in">
+        <div class="safety-icon"><i data-lucide="${U.esc(icon)}" class="w-6 h-6"></i></div>
+        <h3 class="font-ui font-bold text-white mt-5 leading-snug">${U.esc(t)}</h3>
+        <p class="text-sm text-slate-400 mt-2 leading-relaxed">${U.esc(d)}</p>
+      </div>`).join('');
+  }
+};
+
+/* =========================================================================
+   Star performers carousel (auto-rotating, sheet-driven)
+   ========================================================================= */
+const Stars = {
+  idx: 0, timer: null,
+  perView() { return window.innerWidth >= 1200 ? 3 : window.innerWidth >= 768 ? 2 : 1; },
+  render() {
+    const list = App.stars;
+    U.$('#starsTrack').innerHTML = list.map(s => {
+      const avatar = s.photo
+        ? `<img src="${U.esc(s.photo)}" alt="${U.esc(s.name)}" class="avatar" loading="lazy" referrerpolicy="no-referrer" data-fallback="${U.esc(U.initials(s.name))}">`
+        : `<div class="avatar-fallback" aria-hidden="true">${U.esc(U.initials(s.name))}</div>`;
+      return `
+      <div class="star-slide">
+        <article class="glass gold-border p-7 h-full text-center flex flex-col items-center">
+          ${avatar}
+          <span class="badge-gold mt-5"><i data-lucide="award" class="w-3.5 h-3.5"></i>${U.esc(s.badge || 'Star Performer')}</span>
+          <h3 class="font-display text-xl text-white mt-4">${U.esc(s.name)}</h3>
+          <div class="text-sm text-cobalt font-semibold mt-1">${U.esc(s.role)}</div>
+          <p class="text-sm text-slate-400 mt-4 leading-relaxed">${U.esc(s.achievement)}</p>
+          ${s.quarter ? `<div class="mt-auto pt-5 text-[.7rem] font-mono tracking-widest text-slate-500">${U.esc(s.quarter)}</div>` : ''}
+        </article>
+      </div>`;
+    }).join('');
+    // Broken photo → initials fallback (no inline handlers, CSP-friendly)
+    U.$$('#starsTrack img.avatar').forEach(img => img.addEventListener('error', () => {
+      const d = document.createElement('div'); d.className = 'avatar-fallback'; d.textContent = img.dataset.fallback; img.replaceWith(d);
+    }, { once: true }));
+    this.idx = 0; this.dots(); this.go(0); U.icons();
+  },
+  pages() { return Math.max(1, App.stars.length - this.perView() + 1); },
+  dots() {
+    const n = this.pages();
+    U.$('#starDots').innerHTML = Array.from({ length: n }, (_, i) => `<button class="car-dot ${i === this.idx ? 'active' : ''}" data-i="${i}" aria-label="Go to slide ${i + 1}"></button>`).join('');
+  },
+  go(i) {
+    const n = this.pages();
+    this.idx = (i + n) % n;
+    U.$('#starsTrack').style.transform = `translateX(-${this.idx * (100 / this.perView())}%)`;
+    U.$$('#starDots .car-dot').forEach((d, k) => d.classList.toggle('active', k === this.idx));
+  },
+  start() { this.stop(); this.timer = setInterval(() => this.go(this.idx + 1), 4500); },
+  stop() { clearInterval(this.timer); },
+  init() {
+    this.render();
+    U.$('#starPrev').addEventListener('click', () => { this.go(this.idx - 1); this.start(); });
+    U.$('#starNext').addEventListener('click', () => { this.go(this.idx + 1); this.start(); });
+    U.$('#starDots').addEventListener('click', e => { const d = e.target.closest('[data-i]'); if (d) { this.go(+d.dataset.i); this.start(); } });
+    const vp = U.$('#starsViewport');
+    vp.addEventListener('mouseenter', () => this.stop()); vp.addEventListener('mouseleave', () => this.start());
+    // Touch swipe
+    let x0 = null;
+    vp.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; this.stop(); }, { passive: true });
+    vp.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) this.go(this.idx + (dx < 0 ? 1 : -1)); x0 = null; this.start(); });
+    let rw; window.addEventListener('resize', () => { clearTimeout(rw); rw = setTimeout(() => { this.dots(); this.go(this.idx); }, 200); });
+    this.start();
+  }
+};
+
+/* =========================================================================
+   Branches (dynamic — only rows from config/Sheets are rendered)
+   ========================================================================= */
+const Branches = {
+  render() {
+    U.$('#branchGrid').innerHTML = App.branches.map(b => {
+      const isHQ = /head/i.test(b.type || b.name);
+      const tel = b.phone ? 'tel:' + b.phone.replace(/[^\d+]/g, '') : '';
+      return `
+      <article class="glass gold-border glass-hover p-7 w-full sm:w-[420px]">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <div class="eyebrow !text-[.62rem]">${U.esc(b.type || 'Branch Office')}</div>
+            <h3 class="font-display text-2xl text-white mt-3">${U.esc(b.city || b.name)}</h3>
+          </div>
+          <span class="w-12 h-12 rounded-xl flex items-center justify-center ${isHQ ? 'bg-gold/10 border border-gold/40 text-gold' : 'bg-cobalt/10 border border-cobalt/40 text-cobalt'}"><i data-lucide="${isHQ ? 'landmark' : 'map-pin'}" class="w-6 h-6"></i></span>
+        </div>
+        <p class="text-slate-300 mt-5 leading-relaxed">${U.esc(b.address)}</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          ${tel ? `<a href="${U.esc(tel)}" class="btn-cobalt text-sm"><i data-lucide="phone" class="w-4 h-4"></i>${U.esc(b.phone)}</a>` : ''}
+          ${b.mapUrl ? `<a href="${U.esc(b.mapUrl)}" target="_blank" rel="noopener noreferrer" class="btn-cobalt text-sm"><i data-lucide="navigation" class="w-4 h-4"></i>Directions</a>` : ''}
+          ${b.email ? `<a href="mailto:${U.esc(b.email)}" class="btn-cobalt text-sm"><i data-lucide="mail" class="w-4 h-4"></i>Email</a>` : ''}
+        </div>
+      </article>`;
+    }).join('');
+    U.icons();
+  }
+};
+
+/* =========================================================================
+   Smart WhatsApp quotation form (validation, honeypot, rate-limit, logging)
+   ========================================================================= */
+const Quote = {
+  startedAt: Date.now(),
+  init() {
+    const fl = U.$('#qFloors');
+    const opts = ['G (Ground only)'].concat(Array.from({ length: 40 }, (_, i) => `G+${i + 1}`)).concat(['G+40 and above', 'Basement + G+N (specify in notes)']);
+    fl.innerHTML = '<option value="">Select floors</option>' + opts.map(o => `<option>${U.esc(o)}</option>`).join('');
+    U.$('#quoteForm').addEventListener('submit', e => { e.preventDefault(); this.submit(); });
+    U.$$('#quoteForm .field').forEach(f => f.addEventListener('input', () => { f.classList.remove('invalid'); const er = U.$(`[data-err="${f.id}"]`); if (er) er.textContent = ''; }));
+  },
+  rules: {
+    qName: v => /^[\p{L}][\p{L} .'-]{1,59}$/u.test(v) || 'Please enter your name (letters only).',
+    qCompany: v => v.length >= 2 || 'Please enter company or project name.',
+    qCity: v => /^[\p{L}][\p{L} .'-]{1,59}$/u.test(v) || 'Please enter a valid city.',
+    qPhone: v => !v || /^(\+?91)?[6-9]\d{9}$/.test(v.replace(/[\s-]/g, '')) || 'Enter a valid 10-digit mobile or leave blank.',
+    qType: v => !!v || 'Select a lift type.',
+    qFloors: v => !!v || 'Select number of floors.',
+    qCap: v => !!v || 'Select capacity.',
+    qDoor: v => !!v || 'Select door type.'
+  },
+  validate() {
+    let ok = true, first = null;
+    Object.entries(this.rules).forEach(([id, rule]) => {
+      const el = U.$('#' + id), v = U.clean(el.value, 120), r = rule(v);
+      const er = U.$(`[data-err="${id}"]`);
+      if (r !== true) { ok = false; el.classList.add('invalid'); if (er) er.textContent = r; first = first || el; }
+      else { el.classList.remove('invalid'); if (er) er.textContent = ''; }
+    });
+    if (first) first.focus();
+    return ok;
+  },
+  /** Client-side cooldown (server enforces its own limit too). */
+  cooldownLeft() {
+    const last = U.store.get('sanion_last_enquiry') || this._last || 0;
+    return Math.max(0, Math.ceil((last + App.config.enquiryCooldownSec * 1000 - Date.now()) / 1000));
+  },
+  markSent() { this._last = Date.now(); U.store.set('sanion_last_enquiry', this._last); },
+  submit() {
+    const status = U.$('#quoteStatus');
+    // Honeypot / too-fast bot submission → silently pretend success
+    if (U.$('#hpWebsite').value || Date.now() - this.startedAt < 3000) { status.textContent = 'Thank you.'; return; }
+    const wait = this.cooldownLeft();
+    if (wait > 0) { U.toast(`Please wait ${wait}s before sending another enquiry.`); return; }
+    if (!this.validate()) { U.toast('Please complete the highlighted fields.'); return; }
+
+    const g = id => U.clean(U.$('#' + id).value, id === 'qNotes' ? 400 : 120);
+    const lead = {
+      type: 'ENQUIRY', name: g('qName'), company: g('qCompany'), city: g('qCity'), phone: U.digits(g('qPhone')).slice(-12),
+      liftType: g('qType'), floors: g('qFloors'), capacity: g('qCap'), doorType: g('qDoor'), notes: g('qNotes'),
+      website: U.$('#hpWebsite').value, cid: App.clientId(), page: location.href.slice(0, 200), elapsedMs: Date.now() - this.startedAt
+    };
+    const msg = [
+      '*NEW ELEVATOR ENQUIRY — SANION ELEVATORS*',
+      '',
+      `👤 Name: ${lead.name}`,
+      `🏢 Company/Project: ${lead.company}`,
+      `📍 City: ${lead.city}`,
+      lead.phone ? `📞 Mobile: ${lead.phone}` : null,
+      `🛗 Lift Type: ${lead.liftType}`,
+      `🏙️ Floors: ${lead.floors}`,
+      `👥 Capacity: ${lead.capacity}`,
+      `🚪 Door Type: ${lead.doorType}`,
+      lead.notes ? `📝 Notes: ${lead.notes}` : null,
+      '',
+      'Kindly share the quotation and technical proposal.'
+    ].filter(l => l !== null).join('\n');
+
+    App.logLead(lead);          // background log (non-blocking)
+    this.markSent();
+    U.openWhatsApp(msg);        // opened synchronously to avoid popup blockers
+    status.textContent = 'WhatsApp opened with your enquiry — just tap Send.';
+    U.toast('Enquiry ready in WhatsApp ✓');
+    const btn = U.$('#quoteSubmit'); btn.disabled = true; btn.style.opacity = '.6';
+    setTimeout(() => { btn.disabled = false; btn.style.opacity = ''; }, App.config.enquiryCooldownSec * 1000);
+  }
+};
+
+/* =========================================================================
+   Emergency breakdown alert + brochure
+   ========================================================================= */
+const Service = {
+  init() {
+    const modal = U.$('#emModal');
+    const open = () => { modal.classList.add('open'); setTimeout(() => U.$('#emSite').focus(), 50); };
+    const close = () => modal.classList.remove('open');
+    U.$('#emergencyBtn').addEventListener('click', open);
+    modal.addEventListener('click', e => { if (e.target === modal || e.target.closest('[data-close]')) close(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+
+    const opened = Date.now();
+    U.$('#emForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const f = e.target;
+      if (f.website.value) return close();
+      const site = U.clean(U.$('#emSite').value, 100), loc = U.clean(U.$('#emLoc').value, 100), issue = U.clean(U.$('#emIssue').value, 60);
+      let ok = true;
+      [['emSite', site], ['emLoc', loc]].forEach(([id, v]) => {
+        const bad = v.length < 2; U.$('#' + id).classList.toggle('invalid', bad);
+        U.$(`[data-err="${id}"]`).textContent = bad ? 'Required' : ''; if (bad) ok = false;
+      });
+      if (!ok) return;
+      const last = U.store.get('sanion_last_emergency') || 0;
+      if (Date.now() - last < 30000) { U.toast('Alert already sent — please also call the service line.'); return; }
+      U.store.set('sanion_last_emergency', Date.now());
+      App.logLead({ type: 'EMERGENCY', name: 'Emergency Alert', company: site, city: loc, liftType: issue, notes: 'Emergency breakdown alert from website', website: '', cid: App.clientId(), elapsedMs: Date.now() - opened });
+      U.openWhatsApp(`🚨 *EMERGENCY BREAKDOWN ALERT* 🚨\n\nSite: ${site}\nLocation: ${loc}\nSituation: ${issue}\n\nPlease dispatch a technician immediately.`);
+      close();
+    });
+
+    U.$('#brochureBtn').addEventListener('click', e => {
+      const url = App.config.brochureUrl;
+      if (url) { e.preventDefault(); window.open(url, '_blank', 'noopener'); }
+      else { e.preventDefault(); U.toast('Opening WhatsApp to request the latest brochure…'); U.openWhatsApp('Hello SANION ELEVATORS, please share your latest Technical Brochure (PDF).'); }
+    });
+  }
+};
+
+/* =========================================================================
+   Boot
+   ========================================================================= */
+function renderDynamic() { Bindings.render(); Branches.render(); Stars.render(); }
+
+document.addEventListener('DOMContentLoaded', async () => {
+  App.loadCache();
+  Brand.init();      // blue SANION emblems (navbar-independent placeholders)
+  Scene.build();     // golden-hour skyline
+  UI.init();
+  Clients.init();
+  Solutions.init();
+  Calculator.init();
+  Finishes.init();
+  Safety.init();
+  Quote.init();
+  Service.init();
+  Stars.init();
+  Elevator.init();
+  Bindings.render();
+  Branches.render();
+  U.icons();
+  // Lucide loads with "defer" — re-run once it's ready
+  window.addEventListener('load', () => U.icons());
+
+  if (await App.loadRemote()) { renderDynamic(); }
+});
+</script>
+</body>
+</html>
